@@ -1,46 +1,23 @@
 window.NEWS_DATA = {
- "date": "יום ראשון, 29 בנובמבר 2026",
- "date_he": "29/11/2026",
- "updated": "23:31",
+ "date": "יום שני, 30 בנובמבר 2026",
+ "date_he": "30/11/2026",
+ "updated": "05:12",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "רצח בניהו רזי: אלה הסיבות להחלטה לשחרר את צרפי וחוטה למעצר בית | המסמך המלא",
-  "summary": "הפרקליטות עוד עשויה לערער לבית המשפט העליון אחרי החלטת המחוזי על חלופת מעצר לאגם צרפי ושילת חוטה, שנאשמות ברצח בכוונה של בניהו רזי, אך מפרטי ההחלטה המלאה שהגיעה לידי ynet עולה כי השופט קבע: הנערים שנאשמים בדקירת הצעיר הם שקיבלו את ההחלטה לרצוח, הבנות לא רצו במ…",
-  "link": "https://www.ynet.co.il/news/article/byzkhx9yxg",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/S1bonZ9yme/S1bonZ9yme_0_0_850_479_0_medium.jpg"
+  "title": "הרוגה בהתנגשות רכב בגדר באזור צפון ים המלח",
+  "summary": "בכביש 1 נהרגה פלסטינית בת 50 בהתנגשות רכב בגדר. במד\"א אמרו: \"היא ככל הנראה התמוטטה בעקבות אירוע רפואי במהלך נסיעה\"",
+  "link": "https://www.ynet.co.il/news/article/sympv00c17l",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/ByIGLO9yQe/ByIGLO9yQe_0_0_1599_899_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
-   "title": "עתלית · 25.1° / 16.7°",
-   "summary": "כרגע 17.3°, לחות 92%, רוח 5.4 קמ״ש. סיכוי משקעים 60%.",
-   "source": "Open-Meteo · השירות המטאורולוגי",
+   "title": "עתלית — התחזית להיום",
+   "summary": "לא הצלחתי למשוך תחזית כרגע.",
+   "source": "Open-Meteo",
    "link": "",
-   "stats": [
-    [
-     "מקסימום",
-     "25.1°"
-    ],
-    [
-     "מינימום",
-     "16.7°"
-    ],
-    [
-     "לחות",
-     "92%",
-     92
-    ],
-    [
-     "רוח",
-     "5.4 קמ״ש"
-    ],
-    [
-     "סיכוי גשם",
-     "60%",
-     60
-    ]
-   ]
+   "stats": []
   },
   {
    "section": "כדורגל",
@@ -51,24 +28,24 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Hapoel Nof Ha'galil נגד Maccabi Bialik Ata",
-     "3:1 · הסתיים"
+     "Amishav Petah Tikva נגד Hapoel Hod HaSharon",
+     "1:1 · הסתיים"
     ],
     [
-     "Sekzia Nes Ziona נגד Hapoel Segev Shalom",
+     "Beitar Tel Aviv Holon F.C. נגד Bnei Jaljulia",
+     "4:1 · הסתיים"
+    ],
+    [
+     "SC Kababir נגד MS Netanya",
      "0:3 · הסתיים"
     ],
     [
-     "M.S Ramla נגד MS Shikun HaMizrah",
-     "2:2 · הסתיים"
+     "Hapoel Ironi Baka El Garbia נגד Beitar Nahariya",
+     "2:4 · הסתיים"
     ],
     [
-     "MS Tzeirei Kfar Kana נגד Hapoel Dir Khana",
+     "Hapoel Azur נגד הפועל חדרה",
      "0:2 · הסתיים"
-    ],
-    [
-     "Hapoel Mahne-Yehuda נגד Hapoel Marmorek",
-     "4:1 · הסתיים"
     ]
    ]
   },
@@ -81,34 +58,34 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "AS Roma נגד Monza",
-     "4:0 · הסתיים"
-    ],
-    [
-     "Celta Vigo נגד Villarreal",
-     "1:2 · הסתיים"
-    ],
-    [
-     "Jwaya נגד Safa",
+     "Real Sociedad נגד Sevilla",
      "2:4 · הסתיים"
     ],
     [
-     "Borussia Dortmund נגד Bayer Leverkusen",
-     "1:2 · הסתיים"
+     "Treasure Beach Fc נגד Mount Pleasant",
+     "נדחה"
     ],
     [
-     "Al Ansar נגד Tripoli SC",
-     "5:1 · הסתיים"
+     "Humble Lions נגד Montego Bay Utd",
+     "1:5 · הסתיים"
+    ],
+    [
+     "Dunbeholden Fc נגד Racing United",
+     "2:2 · הסתיים"
+    ],
+    [
+     "Cavalier FC נגד Tru-Juice FC",
+     "0:2 · הסתיים"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "בלעדי | בית\"ר ירושלים עשויה לקחת משועה את סרט הקפטן",
-   "summary": "התרסה אחת יותר מדי: אחרי שורת אירועים משמעתיים והסערה בדרבי, במועדון שוקלים לנקוט בפעולה כנגד השחקן. ההחלטה הסופית צפויה להתקבל בשבועות הקרובים, כשאצילי, סילבה וגדראני מועמדים לרשת אותו",
+   "title": "איטליה עשתה היסטוריה: זכתה בגביע דייויס בפעם הרביעית ברציפות",
+   "summary": "מוסטי ו-ואוואסורי ניצחו את אלקראס וגרנולרוס במשחק הזוגות המכריע והעניקו לאיטליה 1:2 דרמטי ותואר נוסף: \"הופעה מדהימה\"",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/israelisoccer/article/hkhe4fcjxg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/r1udSW5k7e/r1udSW5k7e_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/sjfwzt9kmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/HkhdmK5J7e/HkhdmK5J7e_0_0_800_451_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +95,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "\"טעיתי\": ירדן שועה התנצל אחרי שלעג לשוער הפועל ירושלים בדרבי",
-   "summary": "קפטן בית\"ר ירושלים, שחיקה את הזינוק של נדב זמיר אחרי שער היתרון של יוג'ין אנסה, לקח אחריות גם על התקרית עם אלכס מוסונדה מהפועל פ\"ת. \"גם לי יש רגעים שבהם הרגש גובר על שיקול הדעת\", כתב באינסטגרם",
+   "title": "סיבה לדאגה? דני אבדיה נפצע בניצחון הדרמטי של פורטלנד",
+   "summary": "פחות משתי דקות למחצית, הכוכב הישראלי ספג ברך לירך הימנית, ירד לחדר ההלבשה ולא חזר לשחק. המאמן נורי: \"הוא יעבור בדיקה\". בלעדיו, פורטלנד מחקה פיגור של 15 נקודות ברבע האחרון, השלימה מהפך דרמטי וניצחה 109:112 את ניו אורלינס",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/israelisoccer/article/h16mwcfj7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/H1QKhYY17e/H1QKhYY17e_654_218_1436_809_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/worldbasketball/article/byuejdqyxl",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/SkAMpvqyQg/SkAMpvqyQg_99_45_414_233_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +109,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "האיגוד דורש להרחיק את טי.ג'יי ליף משני משחקים: \"פגיעה בנבחרת ובמדינה\"",
-   "summary": "במקביל להכנות למשחק מול לטביה (שני, 19:30), איגוד הכדורסל החליט להעמיד את שחקן מכבי ת\"א לדין בעקבות סירובו להתייצב לזימון הנבחרת. האיגוד דורש קנס כספי כבד והרחקה על תנאי משני משחקים. תומר גינת חוזר לסגל, רני בלגה עשוי לערוך בכורה",
+   "title": "הרגע ההיסטורי מתקרב? כריסטיאנו רונאלדו ובנו יתאמנו יחד באל-נאסר",
+   "summary": "על פי דיווח בסעודיה, אנג' פוסטקוגלו החליט לזמן את כריסטיאנו רונאלדו ג'וניור בן ה-16 לאימוני הקבוצה הבוגרת. צעד ראשון בדרך להגשמת החלום של השניים לשחק יחד במשחק רשמי?",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/israelibasketball/article/rkqrm0fk7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/02/09/SyTVG11vDZl/SyTVG11vDZl_0_272_3000_1689_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/worldsoccer/article/bj55qdcy7g",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/SyHRQOcyXx/SyHRQOcyXx_0_0_3000_1689_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +123,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "מהפך דרמטי בספרד: רה\"מ האנטי-ישראלי הודח, התחזקות היסטורית לימין הקיצוני",
-   "summary": "אחרי 8 שנות שלטון של פדרו סנצ'ס, גוש הימין בספרד זוכה לרוב מוחלט בפרלמנט אחרי שנספרו כ-99% מהקולות. מפלגת העם השמרנית בראשות אלברטו נונייס פייחו מובילה עם 132 מושבים לעומת 116 לסוציאליסטים, \"ווקס\" מזנקת מ-33 ל-52 מושבים - ובכך מפלגת ימין קיצוני צפויה להשתלב במ…",
+   "title": "גבר אותר ללא רוח חיים בחוף בתל אביב",
+   "summary": "צוות מד\"א קבע באת מותו של הגבר כבן ה-30 בחוף ירושלים בעיר, אחרי שאותר במקום כשהוא מחוסר הכרה. המשטרה פתחה בחקירה",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/skafl1cyxx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/SJvPb00Yy7x/SJvPb00Yy7x_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/ry8ujpcyme",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/07/Sy72qCGIGx/Sy72qCGIGx_1_207_1280_721_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,11 +137,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "מדינה יהודית אין  פירושה עליונות יהודית",
-   "summary": "ההסתה נגד ערביי ישראל מזכירה תקופות אפלות, שבהן גם העם היהודי היה \"אויב מבפנים\".  כמעט מיליון אזרחים מהחברה הערבית יצאו לממש את זכותם הדמוקרטית והצביעו בבחירות. פסילת  המנהיגות הפוליטית שלהם וכינויים כ\"תומכי טרור\", היא פסילה של זכותם הבסיסית ביותר. עלינו  להיו…",
+   "title": "התחזית: גשמים ירדו, חשש משיטפונות - ומתי צפוי שלג בחרמון?",
+   "summary": "אחרי שבקרני שומרון נמדדה כמות חריגה במיוחד, ושם גבר תועד שוחה ברחוב שהוצף, הטמפרטורות יעלו - אך הגשם יחזור. הוא ילווה בסופות רעמים, לצד חשש משיטפונות מקומיים בנחלי הדרום והערבה. גשם צפוי לרדת גם בימים הבאים",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/yokra14973804",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/yk14974113/yk14974113_81_0_926_521_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/skdd8ctkmx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/SJqWhCFJXg/SJqWhCFJXg_0_229_464_262_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -216,6 +193,20 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
+   "title": "הונאה, ביזאר וריח של אוסקר: 'לראות את הכל' שובר את החוקים",
+   "summary": "יזמית מבריקה שנחשפה כנוכלת בקנה מידה תנ\"כי, במאי מוזר שהתגלה כסמל סקס ודוקו באורך של 'האודיסאה' שכבר הכניס  100 מיליון דולר: איך הפך 'לראות את הכל' לתופעה הקולנועית המפתיעה של השנה, מי השחקנית שפחדה שההשתתפות בסרט תרסק לה את הקריירה ולמה זה עוד עשוי להיגמר באו…",
+   "source": "ynet - תרבות ובידור",
+   "link": "https://www.ynet.co.il/entertainment/article/yokra14967009",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/H1eCrG5Wyme/H1eCrG5Wyme_717_395_786_443_0_medium.jpg",
+   "stats": [
+    [
+     "מקור",
+     "ynet - תרבות ובידור"
+    ]
+   ]
+  },
+  {
+   "section": "בידור",
    "title": "עידן עמדי חזר לבמה אחרי הניתוח - והפתיע את איציק קלה | צפו",
    "summary": "אחרי שהודיע שייאלץ להיעדר מהופעות בתקופה הקרובה בגלל ניתוח נוסף שעבר, עידן עמדי הפתיע את איציק קלה במופע פתיחת העונה של תזמורת ירושלים מזרח ומערב. לפני 25 שנה היה זה קלה שהפתיע את עמדי - בבר המצווה שלו",
    "source": "ynet - תרבות ובידור",
@@ -243,34 +234,20 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "section": "בידור",
-   "title": "הוא אולי לא היה הגאון המוזיקלי של הביץ' בויז, אבל קשה לדמיין אותם בלעדיו",
-   "summary": "הגאונות של בראיין ווילסון אולי עמדה במרכז הסיפור של הביץ' בויז, אבל מייק לאב היה הקול והפנים שהביאו את החלום הקליפורני אל הקהל במשך יותר משישה עשורים. עם מותו, נפרדים גם מהאיש שהמשיך לשאת את שם הלהקה על הבמות עד כמעט הרגע האחרון",
-   "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/ry6y11ifkmg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/05/11/rJwTk81kfl/rJwTk81kfl_0_112_3000_1689_0_medium.jpg",
-   "stats": [
-    [
-     "מקור",
-     "ynet - תרבות ובידור"
-    ]
-   ]
-  },
-  {
    "section": "לומדים",
    "learn": true,
-   "title": "אפקט דנינג-קרוגר",
-   "summary": "ככל שאדם יודע פחות בתחום, כך הוא נוטה להעריך את הידע שלו בו ביתר. מומחים אמיתיים דווקא מפחיתים בערך עצמם.",
-   "source": "תמצית ידע יומית · מוח וקוגניציה",
+   "title": "למה השמיים כחולים",
+   "summary": "אור השמש מתפזר באטמוספרה, והצבע הכחול (גל קצר) מתפזר הכי הרבה — לכן אנחנו רואים אותו מכל הכיוונים.",
+   "source": "תמצית ידע יומית · פיזיקה",
    "link": "",
    "stats": [
     [
      "תחום",
-     "מוח וקוגניציה"
+     "פיזיקה"
     ],
     [
      "עובדה בונוס",
-     "לתמנון יש שלושה לבבות ודם כחול."
+     "דבש לא מתקלקל — נמצא דבש בן 3,000 שנה שעדיין אכיל."
     ]
    ]
   }
