@@ -1,46 +1,23 @@
 window.NEWS_DATA = {
- "date": "יום שני, 30 בנובמבר 2026",
- "date_he": "30/11/2026",
- "updated": "17:49",
+ "date": "יום שלישי, 1 בדצמבר 2026",
+ "date_he": "01/12/2026",
+ "updated": "08:09",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "תיעוד חריג: שוטר איים במכוש על אזרחים בזמן פשיטה משטרתית",
-  "summary": "במהלך פשיטה לאיתור שב\"חים בשכונת מאה שערים תועד שוטר שאחז במכוש מניף אותו לעבר תושבים שניסו להפריע למעצרים. המשטרה מסרה כי האירוע ייבדק: \"נעצרו 10 שב\"חים, תושבי המקום התגודדו סביב השוטרים והמבנה\"",
-  "link": "https://www.ynet.co.il/news/article/hybgfeoyxe",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/rJG9GEjkml/rJG9GEjkml_381_0_468_264_0_medium.jpg"
+  "title": "ה-10% הנותרים: בנט ואיזנקוט קרובים לסיכום, וזה המסר ליהדות התורה",
+  "summary": "הסוגיות המרכזיות כבר סוכמו בין \"ביחד\" ל\"ישר\", אך בנט עדיין מבקש לראות את מתווה הגיוס - ומבהיר: לא אכשיל הקמת ממשלה. בסביבת איזנקוט העבירו מסר לחרדים: \"רוצים חוק שיעבור בבג\"ץ - תתפשרו\". המתווה שנבחן: פטור נרחב לצד עידוד גיוס אקטיבי. המתקפה על נתניהו בביטאון: \"מ…",
+  "link": "https://www.ynet.co.il/news/article/r1h8een17l",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/r1dKpMqkQg/r1dKpMqkQg_0_0_850_479_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
-   "title": "עתלית · 24.9° / 16.9°",
-   "summary": "כרגע 19.5°, לחות 62%, רוח 1.5 קמ״ש. סיכוי משקעים 60%.",
-   "source": "Open-Meteo · השירות המטאורולוגי",
+   "title": "עתלית — התחזית להיום",
+   "summary": "לא הצלחתי למשוך תחזית כרגע.",
+   "source": "Open-Meteo",
    "link": "",
-   "stats": [
-    [
-     "מקסימום",
-     "24.9°"
-    ],
-    [
-     "מינימום",
-     "16.9°"
-    ],
-    [
-     "לחות",
-     "62%",
-     62
-    ],
-    [
-     "רוח",
-     "1.5 קמ״ש"
-    ],
-    [
-     "סיכוי גשם",
-     "60%",
-     60
-    ]
-   ]
+   "stats": []
   },
   {
    "section": "כדורגל",
@@ -51,24 +28,24 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Hapoel Beer Sheva U19 נגד Maccabi Tel Aviv U19",
-     "0:0 · מחצית שנייה"
+     "Hapoel Ra'anana U19 נגד Maccabi Netanya U19",
+     "0:1 · הסתיים"
     ],
     [
-     "Hapoel Raanana נגד SC Ashdod",
-     "0:0 · מחצית"
+     "SC Ashdod U19 נגד Hapoel Haifa U19",
+     "3:1 · הסתיים"
     ],
     [
-     "Hapoel Afula נגד Bnei Yehuda",
-     "2:1 · מחצית"
+     "Bnei Mejar נגד MS Bnei Hagolan",
+     "0:2 · הסתיים"
     ],
     [
-     "Hapoel Rishon Lezion נגד Ironi Modiein",
-     "2:0 · מחצית"
+     "Hapoel Bnei Ein Mahil נגד Akhva Sha'ab",
+     "0:5 · הסתיים"
     ],
     [
-     "Amishav Petah Tikva נגד Hapoel Hod HaSharon",
-     "1:1 · הסתיים"
+     "Maccabi Haifa U19 נגד Hapoel Kfar Saba U19",
+     "6:2 · הסתיים"
     ]
    ]
   },
@@ -81,34 +58,34 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Shakhtar Donetsk נגד Bukovyna",
-     "0:0 · מחצית שנייה"
+     "Arnett Gardens נגד Chapelton",
+     "3:0 · הסתיים"
     ],
     [
-     "Lecce נגד Atalanta",
-     "1:2 · מחצית ראשונה"
+     "Kitara Fc נגד Maroons",
+     "טרם התחיל"
     ],
     [
-     "Us Biskra נגד MB Rouisset",
-     "0:0 · הסתיים"
+     "Bul נגד Kigezi Homeboyz FC",
+     "טרם התחיל"
     ],
     [
-     "JS El Biar נגד ASO Chlef",
-     "2:0 · הסתיים"
+     "Lugazi FC נגד URA SC",
+     "טרם התחיל"
     ],
     [
-     "Usm Khenchela נגד ES Setif",
-     "1:1 · הסתיים"
+     "Olympique Akbou נגד Cr Temouchent",
+     "טרם התחיל"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "רבע 1, 02:31: ישראל - לטביה 11:11",
-   "summary": "מוקדמות אליפות העולם, מחזור 10: התמודדות צמודה. הכחולים-לבנים רוצים להמשיך במומנטום מהולנד ולסיים את הקמפיין עם טעם טוב, זלמנסון פתח נהדר",
+   "title": "כדורסל נשים: ריצת 0:15 דרמטית לרמת גן, שהדהימה את אשדוד",
+   "summary": "הקבוצה של נעמי קולודני הרשימה עם 51:60 על אשדוד, חיפה גברה על פ\"ת. חולון לא התקשתה מול כרמיאל",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/one540283",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/one1900802/one1900802_0_0_800_444_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/israelibasketball/article/r19bve3jql",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/H1aH4xhymx/H1aH4xhymx_287_59_1600_901_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +95,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "דקה 45: הפועל רעננה - מ.ס אשדוד 0:0",
-   "summary": "ליגה לאומית, מחזור 14: המארחת שולטת ועדיפה על כר הדשא, אך מתקשה לייצר איומים למסגרת. במקביל: עפולה - בני יהודה 1:2, ראשל\"צ - מודיעין 0:1",
+   "title": "גורבנקו עלתה לגמר ב-200 מעורב אישי באליפות העולם, שיא ישראלי לנבחרת השליחים",
+   "summary": "גורבנקו סיימה את המוקדמות במקום הרביעי עם 2:05.55 דקות, ותתחרה בגמר. השליחים שיפרו ב-6.17 שניות את שיאם הקודם ב-4X100",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/one540282",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/one1901394/one1901394_0_0_800_444_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/s1xqpj2yqx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/B1XpnJ21Qe/B1XpnJ21Qe_0_0_1280_721_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +109,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "הקאמבק של המנכ\"ל היוצא: רייכנשטיין מוביל את המגעים להעברת הפועל ת”א למונאקו",
-   "summary": "אחרי שעזב באוגוסט, צחי רייכנשטיין הוא האיש שניהל את המו”מ מול הרשויות במונאקו. האדומים מתכננים להחזיר את מרכז חייהם לישראל, להעביר את משחקי הבית ביורוליג מסופיה לנסיכות ולהסתמך על שתי טיסות שבועיות של ארקיע לניס. הדירות בבולגריה יישארו לרשות המועדון למקרה של ה…",
+   "title": "26 נק' לדונצ'יץ' בהפסד ליוסטון, גם הספרס נוצחו",
+   "summary": "הרוקטס נצמדו ללייקרס עם 105:110 אחרי 27 נקודות של שנגון, סן אנטוניו לא הסתדרה מול הבאקס בלי וומבניאמה. 28 ליוקיץ' בהפסד לדטרויט, 22 לטייטום",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/israelibasketball/article/h1ikrbskmg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/29/rkNRIavSfe/rkNRIavSfe_0_145_725_408_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one540361",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/one1901483/one1901483_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +123,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "ארה\"ב: אסירה בהיריון שנכלאה בגין גניבת רכבים השתלטה על ניידת - ונמלטה ל-4 ימים",
-   "summary": "רבקה טיילור (26) הייתה בדרכה חזרה מבדיקת מעקב היריון לכלא בניו מקסיקו כששלושת הסוהרים שליוו אותה עצרו במסעדת מזון מהיר. היא לא הייתה אזוקה, ניצלה את ההזדמנות - ונמלטה ברכבם. סגר הוטל על כל בתי הכלא במדינה, פרס של 5,000 דולר הוצע למי שיסייע בלכידתה ולבסוף היא נ…",
+   "title": "תיעוד ממעוף הציפור: צה\"ל השלים את המכשול שחוצה את הרצועה",
+   "summary": "הושלמה הקמת המכשול בקו הצהוב בדרום עזה, שמורכב מתעלה ומסוללה, כך לפי צה\"ל. אמש: חיל האוויר תקף בחאן יונס להסרת איומים מיידיים לאחר שבוצע ירי לעבר הכוחות בקו הצהוב",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/skdgvqo1xl",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/BkURyNjJQx/BkURyNjJQx_0_0_1536_864_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/rk7kle3jqe",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/rkWwa12y7e/rkWwa12y7e_0_0_2047_1152_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,15 +137,29 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "9 חשודים באונס הקבוצתי בחולון יישארו במעצר, החוקרת: \"חוויתי אירועים קשים - זה חריג\"",
-   "summary": "הנערים, בני 14 עד 17, חשודים בפגיעות מיניות בבת ה-14 במקלטים ובגנים ציבוריים בחולון. חשוד אחד שוחרר למעצר בית בתנאים. קצינת הנוער במשטרת חולון אמרה ל-ynet כי מדובר בתיק מורכב, \"עם ריבוי מעורבים ועבירות קשות\", שכמוהו עוד לא ראתה: \"לא פשוט לשמוע מה שהיא עברה. הי…",
+   "title": "האיום שחוצה כל גבול: אסור לחכות ליום שבו בלון עם חומר נפץ יפגע במטוס קרב",
+   "summary": "‏ההברחות של הבדואים בגבול הדרומי, בדיוק כמו הטרור היהודי ביו\"ש, מלמדות על אובדן המשילות של ממשלת ישראל לאורך שנים. בשני המקרים לא מדובר בבעיה שארגון ביטחוני אחד יכול לפתור, זה כשל מערכתי שחייב מענה מדינתי רחב",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/hyvczxoyxl",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/S1dQ1hqyXe/S1dQ1hqyXe_0_219_2016_1134_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/yokra14975565",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/28/BygDSqfOkml/BygDSqfOkml_0_0_768_631_0_medium.jpg",
    "stats": [
     [
      "מקור",
      "ynet - חדשות"
+    ]
+   ]
+  },
+  {
+   "section": "AI",
+   "title": "פתחתם את Cursor הבוקר והתבלבלתם? זה לא אתם, זה אילון מאסק",
+   "summary": "מפתחים בכל העולם פתחו הבוקר (ג') את ה-IDE שלהם וחשבו לרגע שהם טעו באפליקציה, אבל הכל בסדר. זה לא אתם. שלושה חודשים אחרי ש-SpaceXSI השלימה את רכישת Anysphere, הסטארטאפ שמאחורי Cursor, הודיעה עכשיו החברה כי תאחד את כל כלי הפיתוח שלה תחת המיתוג של גרוק (וזה לא אמ…",
+   "source": "גיקטיים",
+   "link": "https://www.geektime.co.il/spacex-cursor-rebrands-to-grok-build-new-agents-window/",
+   "image": null,
+   "stats": [
+    [
+     "מקור",
+     "גיקטיים"
     ]
    ]
   },
@@ -201,26 +192,12 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "section": "AI",
-   "title": "סטארטאפ ישראלי שנחשף עכשיו רוצה לחסוך לצוותי הסייבר הרבה זמן",
-   "summary": "כלי האבטחה שיש לכם בארגון כבר שלח התראה על חולשה. אבל עכשיו מה? לכו תבינו אם היא בכלל מסכנת את הארגון, מי אחראי על הקוד ואיך מתקנים את הבעיה. בדיוק את העבודה הזאת רוצה הסטארטאפ הישראלי Rival להעביר לסוכני ה-AI, והוא נחשף היום (ב') עם גיוס חדש כדי לעשות זאת. \"י…",
-   "source": "גיקטיים",
-   "link": "https://www.geektime.co.il/rival-security-raises-10m-seed/",
-   "image": null,
-   "stats": [
-    [
-     "מקור",
-     "גיקטיים"
-    ]
-   ]
-  },
-  {
    "section": "בידור",
-   "title": "אחרי פחד הבמה שהרחיק אותה: יהודית רביץ חוזרת עם מופע משלה",
-   "summary": "רביץ חזרה לבמות לאחר היעדרות ממושכת בהופעות עם \"הכבש השישה עשר\", וכעת הודיעה כי תעלה מופע חדש שיתקיים בהיכל התרבות בתל אביב, בתאריכים 28 עד 30 בינואר. \"השנתיים האחרונות היו מתנה. אני שמחה ומתרגשת לחזור לבמה עם מופע משלי\", אמרה",
+   "title": "נועה קירל כובשת את המסך? \"הדרך של נועה\" היא בעיקר פרסומת לעצמה",
+   "summary": "בטלנובלה החדשה, שעלתה בערוץ 16, קירל והכוכב הארגנטינאי אגוסטין ברנסקוני מגלים שבני הזוג שלהם בגדו בהם זה עם זה - ומתאהבים עוד באותו ערב. מדובר במוצר קלישאתי ופלקטי שהדבר היחיד שיש לו להתהדר בו הוא מספר העוקבים של הקאסט - בעידן של להיטים בספרדית כמו \"אליטה\" למש…",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/b1pu7kiymx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/rkc7wkikme/rkc7wkikme_0_54_1121_631_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/hkfdp1hjml",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/19/r1VEWaOhCzl/r1VEWaOhCzl_0_0_3000_1689_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -230,11 +207,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "אמיר בנאי גנב את ההצגה, רן דנקר הפחיד את הילדים: הפסטיגל חוזר ובגדול",
-   "summary": "אחרי שנים של להיטים מוכרים, הפסטיגל מחזיר למרכז את תחרות השירים המקוריים ומגייס את נועה קירל, רן דנקר ואליאנה תדהר לצד שורה של מצטרפים חדשים במופע עתיר אפקטים, רקדנים ולהיטי קיי-פופ. אז יצאנו לבדוק אם הקסם עדיין עובד - וחזרנו עם תשובה די ברורה",
+   "title": "רשמית: \"פאודה\" תהפוך לסרט - שיצולם כולו בישראל",
+   "summary": "לפי הודעת ההפקה לצוות השחקנים, שצפוי לכלול את כוכבי הסדרה, העבודה על הסרט תחל בחודש מרץ והצילומים יחלו בחודש יוני",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/b1y7oqqj7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/BJ2dP2WcyXg/BJ2dP2WcyXg_110_184_434_244_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/rjqhzg3ymg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/05/19/ryb1LgKYJfe/ryb1LgKYJfe_347_25_754_424_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -244,11 +221,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "\"מתרגשת לשבור שיא גינס\": ההודעה המפתיעה של ליא קניג",
-   "summary": "ביום הולדתה ה-97, תיאטרון הבימה הודיע כי מבדיקה שערך ספר השיאים של גינס - ליא קניג היא השחקנית הפעילה המבוגרת בעולם. \"לראות שגם בגילי הקהל ממשיך לבוא להצגות ולמחוא לי כפיים - זו המתנה היפה ביותר שיכולתי לקבל\", מסרה",
+   "title": "מלהיט הפריצה של שלמה ארצי ועד הזכייה באירוויזיון: הרגעים הגדולים בפסטיבל הזמר",
+   "summary": "\"ליל חנייה\" הגיע לבמה רק כי יהורם גאון שכח לבוא לקחת אותו, \"על כפיו יביא\" נכתב בהשראת נגר ירושלמי עני שחלם לבנות כיסא לאליהו הנביא, סיים רביעי והפך לשיר השנה ו\"פראג\" נכשל - ושלח את אריק איינשטיין לרוק. לקראת מופע המחווה לפסטיבל הזמר והפזמון - חזרנו לשירים הגדו…",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/bkavscqj7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/06/04/S1xO3nq6fle/S1xO3nq6fle_351_166_1065_600_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/rys8hr5ymx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/05/06/BJg00Jqwexg/BJg00Jqwexg_123_184_1267_714_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -259,18 +236,18 @@ window.NEWS_DATA = {
   {
    "section": "לומדים",
    "learn": true,
-   "title": "למה השמיים כחולים",
-   "summary": "אור השמש מתפזר באטמוספרה, והצבע הכחול (גל קצר) מתפזר הכי הרבה — לכן אנחנו רואים אותו מכל הכיוונים.",
-   "source": "תמצית ידע יומית · פיזיקה",
+   "title": "ריבית דריבית",
+   "summary": "כשהריבית מצטברת גם על הריבית עצמה, הכסף גדל אקספוננציאלית. איינשטיין כינה זאת 'הפלא השמיני'.",
+   "source": "תמצית ידע יומית · כלכלה",
    "link": "",
    "stats": [
     [
      "תחום",
-     "פיזיקה"
+     "כלכלה"
     ],
     [
      "עובדה בונוס",
-     "דבש לא מתקלקל — נמצא דבש בן 3,000 שנה שעדיין אכיל."
+     "בננות הן פיזור רדיואקטיבי קל בגלל האשלגן שבהן."
     ]
    ]
   }
