@@ -1,20 +1,20 @@
 window.NEWS_DATA = {
  "date": "יום שישי, 4 בדצמבר 2026",
  "date_he": "04/12/2026",
- "updated": "06:55",
+ "updated": "15:32",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "חיזבאללה החדש? ארגון הגרילה הפרו-איראני שצומח בדרום סוריה",
-  "summary": "\"אולי אל-באס\" הוא ארגון סורי פרו-איראני שרחוק ביכולותיו מחיזבאללה אבל עם מטרות דומות בכל הנוגע לישראל. בשבועות האחרונים הוא מצליח להתסיס את הציבור הסורי סביב הנוכחות הישראלית ברצועות הביטחון. במלואת שנתיים לנוכחות צה\"ל בסוריה: פרויקט מיוחד של שומרים ניתח כ-20 …",
-  "link": "https://www.ynet.co.il/news/article/bjnbhf6yxl",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/ryeHjsTkQl/ryeHjsTkQl_0_63_446_252_0_medium.jpg"
+  "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
+  "summary": "חברי סיעת ביחד שהתפצלו מיושב הראש החליטו למנות את סגן יו\"ר הכנסת לתפקיד באופן זמני. בינתיים, הם ימשיכו במו\"מ הקואליציוני מול איזנקוט - ויתנהלו באופן עצמאי: \"פועלים להקים ממשלת תיקון טובה\"",
+  "link": "https://www.ynet.co.il/news/article/skfi118ggme",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/r1ds11BgxXx/r1ds11BgxXx_0_193_1024_576_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
    "title": "עתלית · 18.3° / 14.3°",
-   "summary": "כרגע 14.7°, לחות 89%, רוח 18.3 קמ״ש. סיכוי משקעים 100%.",
+   "summary": "כרגע 15.5°, לחות 88%, רוח 9.7 קמ״ש. סיכוי משקעים 100%.",
    "source": "Open-Meteo · השירות המטאורולוגי",
    "link": "",
    "stats": [
@@ -28,12 +28,12 @@ window.NEWS_DATA = {
     ],
     [
      "לחות",
-     "89%",
-     89
+     "88%",
+     88
     ],
     [
      "רוח",
-     "18.3 קמ״ש"
+     "9.7 קמ״ש"
     ],
     [
      "סיכוי גשם",
@@ -81,34 +81,34 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Mohammedan נגד Bangladesh Police",
-     "טרם התחיל"
+     "Al Ahed נגד Safa",
+     "2:1 · מחצית שנייה"
     ],
     [
-     "Syunik נגד Sardarapat FC",
-     "טרם התחיל"
+     "Us Biskra נגד Usm Khenchela",
+     "0:0 · מחצית שנייה"
     ],
     [
-     "Rayong FC נגד Sukhothai FC",
-     "טרם התחיל"
+     "BKMA Yerevan נגד Gandzasar Kapan",
+     "0:0 · מחצית ראשונה"
     ],
     [
-     "Al Mabarrah נגד Tadamon",
-     "טרם התחיל"
+     "Zira FK נגד Sabah",
+     "0:0 · מחצית ראשונה"
     ],
     [
-     "Al Butnan FC נגד Al-Afreky SC",
-     "טרם התחיל"
+     "Riffa Club נגד Al Hidd",
+     "0:0 · מחצית ראשונה"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "27 נקודות לדני אבדיה, פורטלנד ניצחה את יוטה",
-   "summary": "מרחק נגיעה מטריפל-דאבל: הכוכב הישראלי הוסיף גם 10 אסיסטים ו-8 ריבאונדים ב-109:118 של הבלייזרס, שחזרו מפיגור דו-ספרתי מוקדם ועלו למאזן 7:15, רגע לפני רבע גמר גביע ה-NBA. הנדרסון תרם 26 מהספסל, מוראנט הסתפק ב-14",
+   "title": "היסטוריה בקזחסטן: נבחרות הגברים והנשים בכדורשער זכו באליפות העולם",
+   "summary": "הישג כפול והיסטורי לישראל באליפות העולם בכדורשער: נבחרות הגברים (ניצחון בגמר על ברזיל) והנשים (ניצחון בגמר על טורקיה) הוכתרו לאלופות העולם",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldbasketball/article/b1d4npjxxx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SyUKp2klme/SyUKp2klme_0_13_3000_1689_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/s1kpzlglmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/BygR00GUgeQx/BygR00GUgeQx_0_157_1600_901_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +118,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "הגיע הזמן של שביט מזל | תוכן גולשים",
-   "summary": "הוא סומן כאחד הכישרונות המבטיחים במחלקת הנוער של הפועל ת\"א, אבל התקשה לתקוע יתד בליגת העל. בגיל 25, אחרי לא מעט תחנות בקריירה, שביט מזל נראה בשל מתמיד לעשות את קפיצת המדרגה. אולי הדרך חזרה לבלומפילד עוברת באשדוד? גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick…",
+   "title": "בהפועל ת\"א מאשימים את שחם: ההתנהלות מול איטודיס ערערה אותו",
+   "summary": "הביקורת כלפי היו\"ר גוברת, כאשר במועדון גם טוענים כי התנהלותו הגבירה את הלחץ גם על המאמן. שחם הבהיר: \"אני יו\"ר הפועל ת\"א, ולא הולך לשום מקום\"",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/r1nbvoajqe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2020/06/20/HkxP5bAjpI/HkxP5bAjpI_28_636_1107_612_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/israelibasketball/article/skyvyblxmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/24/Hk3tZnYvfe/Hk3tZnYvfe_0_25_431_243_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +132,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "הישג מרשים לתומפסון, מיאמי ניצחה את וושינגטון",
-   "summary": "השוטינג גארד קלע שלוש שלשות בניצחון של ההיט 121:125 על הוויזארדס ועלה למקום ה-3 בטבלת קלעי השלשות בכל הזמנים. קליבלנד גברה 104:116 על שיקגו",
+   "title": "אשדוד שוב איבדה נקודות, רעננה גברה על מודיעין",
+   "summary": "מוליכת הטבלה התקשתה מול אחי נצרת מהתחתית ונאלצה להסתפק ב-0:0 ביתי. קבוצתו של אדם לם חזרה למסלול הניצחונות לאחר 2:3 משוגע נגד עירוני מודיעין",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/one540692",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/one1902056/one1902056_0_0_800_444_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one540701",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/one1902098/one1902098_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +146,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "36 תלונות, 0 כתבי אישום: \"חלאה, נבלה, אמחק אותך\" | הנשים שבשבי של אלימות גם אחרי הפרידה",
-   "summary": "זו המציאות הכואבת של אלפי נשים. מאיה פנתה שוב ושוב למשטרה נגד הגרוש, נכנסה למקלט עם הבת המשותפת - אבל כל התלונות נסגרו: \"מפחדת, זה רק נהיה יותר גרוע\". בעלה לשעבר של ת' כתב לה עשרות פעמים \"בבקשה תמותי\": \"איים שישסף וידפוק נבוט בראש, אבל גם את צו ההרחקה הוא הפר …",
+   "title": "כשהאמון אינו חלק מהמשוואה",
+   "summary": "המשא ומתן הקצר בין גדי לנתניהו והשיחות של נתניהו עם בנט ולצד זה הקמפיין התקשורתי כנגד גוש השינוי, מהלכי ההשפעה על סיעות וחברי כנסת בודדים, הנכונות על שולחן המשא ומתן, רוטציה בהמשך, תחלופה כל שנה, אי הסכמה על נושאי הליבה וכמובן נסיון העבר, הבהירו לגדי ובנט כי פ…",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/bjyptaq17l",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/BJobHByxQx/BJobHByxQx_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/h11jw7ylxx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/HylkfW5pyQg/HylkfW5pyQg_0_0_802_452_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,11 +160,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "הציתו רכבים וריססו: \"חנוכה שמח\" | רעולי פנים תועדו מגיעים עם מוטות לחווארה",
-   "summary": "חשד לאירוע פשיעה לאומנית נוסף: לפי הפלסטינים פגעו בבתי מגורים והציתו שלושה כלי רכב, לפני שנמלטו. בתיעוד הם נראים משחיתים מצלמות אבטחה",
+   "title": "השגרירים הזרים במתח שיא, רוצים עדכונים באמצע הלילה: האם נתניהו יוחלף?",
+   "summary": "דריכות חריגה בקהילה הדיפלומטית בישראל: הנציגים הזרים פונים שוב ושוב לגורמים פוליטיים ולעיתונאים בניסיון להבין האם איזנקוט יצליח להקים ממשלה - וחלקם אף ביקשו להיפגש עם הרבנים החרדים שיכריעו. ההערכה: חלק מהמדינות מייחלות לסיום כהונת רה\"מ נתניהו, בציפייה לשינוי ב…",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/b1q6wa1xmx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SkdpApkxXe/SkdpApkxXe_452_142_591_333_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/hjcyg7lgmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/12/B1EDFWmRGg/B1EDFWmRGg_0_0_2596_1462_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -174,10 +174,24 @@ window.NEWS_DATA = {
   },
   {
    "section": "AI",
-   "title": "אקזיט: Zenity הישראלית נמכרת ב-900 מיליון דולר",
-   "summary": "ענקית הסייבר האמריקאית F5 הודיעה היום (ו') שתרכוש את הסטארטאפ הישראלי Zenity ב-900 מיליון דולר בעסקה שכוללת מזומן, מניות, מענקי שימור ורכיבים נוספים. אם אכן זה יהיה הסכום הסופי מדובר יהיה ברכישה הגדולה ביותר שנרשמה אי פעם בתחום אבטחת ה-AI בישראל. זניטי, שהוקמה…",
+   "title": "השימוע הסוער של ג'נסן הואנג בסנאט, והמחמאות שלו לישראל",
+   "summary": "אחרי שהתפטר והוחזר לתפקידו בעקבות התערבות הנשיא דונלד טראמפ, מנכ\"ל אנבידיה ג'נסן הואנג התייצב בפני ועדת הבנקאות של הסנאט בנושא הברחת שבבי AI לסין. הואנג הודה לראשונה כי מחשבים עם שבבים של החברה כנראה מוברחים לסין איפשהו בשרשרת האספקה אצל לקוחות של לקוחות של לק…",
    "source": "גיקטיים",
-   "link": "https://www.geektime.co.il/f5-acquires-zenity-ai-agent-security-900-million/",
+   "link": "https://www.geektime.co.il/jensen-huang-senate-hearing/",
+   "image": null,
+   "stats": [
+    [
+     "מקור",
+     "גיקטיים"
+    ]
+   ]
+  },
+  {
+   "section": "AI",
+   "title": "חנות המשחקים Steam ביטלה אירוע מרכזי אחרי שהוצפה במשחקי AI Slop",
+   "summary": "עבור מפתחי אינדי, Steam Next Fest הוא הזדמנות לשים דמו חינמי מול שחקנים, לקבל פידבק ולהיכנס ל-Wishlist שלהם עוד לפני ההשקה. אבל מי מהם שתכננו להיכנס לאירוע שתוכנן להתקיים בעוד כחודשיים יצטרכו לחכות, כי כל \"מפתח AI\" שהחליט ליצור משחק עם קלוד חנק את Steam. לא עו…",
+   "source": "גיקטיים",
+   "link": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/",
    "image": null,
    "stats": [
     [
@@ -201,16 +215,16 @@ window.NEWS_DATA = {
    ]
   },
   {
-   "section": "AI",
-   "title": "גוגל השיקה בישראל את סוכן ה-AI שלה, ועכשיו הוא חינמי",
-   "summary": "לפני כשבועיים גוגל הכריזה על מהלך מעניין מאוד, שהולך חזק על הראש של כל הסוכנים האישיים שכבר קיימים בשוק כמו אינסטינקט, Muse של מטא, Dots של OpenAI וקלוד דואט. היום הסוכן מתחיל להגיע גם למשתמשים שלה בישראל. מחליף שם, מגיע בחינם גוגל הכריזה לפני כשבועיים כי Gemi…",
-   "source": "גיקטיים",
-   "link": "https://www.geektime.co.il/google-gemini-tasks-israel/",
-   "image": null,
+   "section": "בידור",
+   "title": "ראסל ברנד הגיש ערעור על הרשעתו באונס ובתקיפה מינית",
+   "summary": "הקומיקאי והשחקן הבריטי הגיש ערעור על הרשעתו באונס אישה ובתקיפה מינית של שלוש נשים נוספות, ועל עונש המאסר של עשר שנים וחצי שנגזר עליו. משטרת לונדון מסרה כי ידוע לה על הגשת הערעור וכי היא נמנעת מלהתייחס לפרטיו כל עוד ההליך המשפטי מתנהל",
+   "source": "ynet - תרבות ובידור",
+   "link": "https://www.ynet.co.il/entertainment/article/syxswmxl7l",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/15/rJeiJ6x0oGe/rJeiJ6x0oGe_401_17_521_294_0_medium.jpg",
    "stats": [
     [
      "מקור",
-     "גיקטיים"
+     "ynet - תרבות ובידור"
     ]
    ]
   },
@@ -235,20 +249,6 @@ window.NEWS_DATA = {
    "source": "ynet - תרבות ובידור",
    "link": "https://www.ynet.co.il/entertainment/article/bji7yva17x",
    "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/BJOESD6k7e/BJOESD6k7e_0_102_768_433_0_medium.jpg",
-   "stats": [
-    [
-     "מקור",
-     "ynet - תרבות ובידור"
-    ]
-   ]
-  },
-  {
-   "section": "בידור",
-   "title": "אז בואו לאמת / שלמה ארצי",
-   "summary": "\"תעשה טובה, תזיז את האוטו\", אמרה. וכשחזרתי הביתה מחייך חשבתי איך אסביר לה שכבר שבועות אני מתגעגע לארץ שלי, והערב, לרגע אחד, שמעתי אותה קוראת לי להזיז משהו סוף–סוף",
-   "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/yokra14976069",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/04/10/BJdY1hkNxC/BJdY1hkNxC_0_0_1920_1080_0_medium.jpg",
    "stats": [
     [
      "מקור",
