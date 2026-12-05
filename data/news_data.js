@@ -1,39 +1,39 @@
 window.NEWS_DATA = {
  "date": "יום שבת, 5 בדצמבר 2026",
  "date_he": "05/12/2026",
- "updated": "03:58",
+ "updated": "12:58",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "עד 100 מ\"מ גשם, חשש להצפות ושלג בחרמון - ואולי גם בגולן | התחזית - והמכ\"ם",
-  "summary": "החורף בעיצומו: הגשמים יתחזקו היום משעות אחר הצהריים, בעיקר במרכז הארץ, ובמישור החוף הדרומי צפויות כמויות משקעים גדולות במיוחד. בחרמון ימשיך לרדת שלג, וביום שלישי ייתכן שלג קל גם בצפון רמת הגולן. מזג האוויר יוסיף להיות קר מהרגיל לעונה לפחות עד יום שלישי",
-  "link": "https://www.ynet.co.il/news/article/ik037qnl1",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/ryTiFK0JXg/ryTiFK0JXg_0_268_3000_1689_0_medium.jpg"
+  "title": "הודו: תיירת צרפתייה נהרגה וישראלית נפצעה בהסתערות פיל על מבקרים במקדש",
+  "summary": "התקרית הקטלנית התרחשה כשעדר פילים ירד מהגבעות סביב העיר גוואהטי שבצפון-מזרח המדינה לעבר מקדש הינדי במקום. הישראלית לא פנתה לשגרירות בניו-דלהי ומצבה לא ברור. יום קודם לכן נהרג מקומי באירוע דומה במחוז סמוך",
+  "link": "https://www.ynet.co.il/news/article/rjyvkkwxmx",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/HkWhSF11xQg/HkWhSF11xQg_0_29_642_362_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
-   "title": "עתלית · 17.0° / 13.9°",
-   "summary": "כרגע 14.5°, לחות 88%, רוח 2.4 קמ״ש. סיכוי משקעים 98%.",
+   "title": "עתלית · 16.7° / 13.7°",
+   "summary": "כרגע 16.4°, לחות 74%, רוח 6.0 קמ״ש. סיכוי משקעים 98%.",
    "source": "Open-Meteo · השירות המטאורולוגי",
    "link": "",
    "stats": [
     [
      "מקסימום",
-     "17.0°"
+     "16.7°"
     ],
     [
      "מינימום",
-     "13.9°"
+     "13.7°"
     ],
     [
      "לחות",
-     "88%",
-     88
+     "74%",
+     74
     ],
     [
      "רוח",
-     "2.4 קמ״ש"
+     "6.0 קמ״ש"
     ],
     [
      "סיכוי גשם",
@@ -51,24 +51,24 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
+     "Hapoel Petah Tikva U19 נגד Maccabi Haifa U19",
+     "1:1 · מחצית ראשונה"
+    ],
+    [
+     "Hapoel Ihud Bnei Sumei FC נגד Maccabi Bnei Jdeide",
+     "1:0 · מחצית ראשונה"
+    ],
+    [
+     "MS Bnei Hagolan נגד Maccabi Ihud Bnei Ivtin",
+     "0:0 · מחצית ראשונה"
+    ],
+    [
+     "Hapoel Bnei Ba'ana נגד Hapoel Yarka",
+     "0:0 · מחצית ראשונה"
+    ],
+    [
      "מכבי חיפה נגד בית\"ר ירושלים",
      "2:2 · הסתיים"
-    ],
-    [
-     "Maccabi Bnei Jdeide נגד Maccabi Ihud Bnei Ivtin",
-     "1:0 · הסתיים"
-    ],
-    [
-     "Hapoel Marmorek נגד SC Sderot",
-     "1:3 · הסתיים"
-    ],
-    [
-     "Ironi Nir Ramat HaSharon נגד FC Jerusalem",
-     "0:0 · הסתיים"
-    ],
-    [
-     "Hapoel Migdal HaEmek נגד Hapoel Ironi Karmiel",
-     "1:1 · הסתיים"
     ]
    ]
   },
@@ -81,34 +81,34 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Alaves נגד Espanyol",
-     "2:2 · הסתיים"
+     "Chelsea נגד Liverpool",
+     "1:0 · מחצית ראשונה"
     ],
     [
-     "Fortis נגד Dhaka Wanderers",
+     "Radnik Bijeljina נגד BSK Banja Luka",
+     "0:0 · מחצית ראשונה"
+    ],
+    [
+     "Ethiopia Bunna נגד Hadiya Hossana",
+     "0:0 · מחצית ראשונה"
+    ],
+    [
+     "מכבי תל אביב נגד עירוני טבריה",
      "טרם התחיל"
     ],
     [
-     "PWD Sports Club נגד Fakirapool Young Men",
-     "טרם התחיל"
-    ],
-    [
-     "Abahani נגד Bashundhara Kings",
-     "טרם התחיל"
-    ],
-    [
-     "Brothers U. נגד Arambagh",
+     "Racing Santander נגד Deportivo A Coruña",
      "טרם התחיל"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "באיירן שבה למקום הראשון בגרמניה, פ.ס.ז' עם עוד ניצחון, תיקו לסולומון",
-   "summary": "הבווארים הפצועים והחבולים ניצחו 0:1 את פאדרבורן ועקפו זמנית את המוליכה דורטמונד, שתשחק ביום ראשון נגד שאלקה. צרפת: האלופה פתחה פער של תשע נקודות בפסגה לאחר 0:2 בחוץ על טולוז. צ'מפיונשיפ: 33 דקות לישראלי ב-1:1 של ווסטהאם מול שפילד יונייטד",
+   "title": "אחרי הארד: גורבנקו בגמר שלישי באליפות העולם בבריכות קצרות",
+   "summary": "השחיינית הישראלית עלתה לגמר ב-50 מטר חזה עם 29.46 שניות, התוצאה החמישית בחצי הגמר. עוד קודם קבעה עם נבחרת השליחים המעורבת שיא ישראלי חדש ב-4X100 מטר מעורב מיקס",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldsoccer/article/s14qm2xeqe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/B1lrQD2lgXg/B1lrQD2lgXg_0_134_2942_1657_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/bknmrmblxe",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/HkjMA7ZlXg/HkjMA7ZlXg_0_0_2560_1442_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +118,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "עוד 12 ל-1,000: כריסטיאנו רונאלדו כבש את שערו ה-988 בקריירה | צפו",
-   "summary": "הפורטוגלי מצא את הרשת בפעם ה-11 העונה בכל המסגרות במדי אל-נאסר, והוביל אותה לניצחון 0:1 על אל-קדאיש - שסידר לה את המקום השני בטבלה",
+   "title": "דיווח: פורטלנד עשויה לצרף את אנתוני דייויס",
+   "summary": "ג'ייסון קוויק מהאתלטיק מעריך שקבוצתו של דני אבדיה תנסה לצרף את הסנטר בן ה-33 של וושינגטון בטרייד, ומנתח כיצד לדעתו המהלך ישפיע על הקבוצה ועל הישראלי",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldsoccer/article/bjz3zoggxe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/SJ2EWiexXx/SJ2EWiexXx_726_499_1845_1039_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/worldbasketball/article/r1hijvwe7e",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/H1ri1PZxXe/H1ri1PZxXe_0_68_3000_1689_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +132,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "22 שערים, אפס איטלקים: שפל חדש בסרייה א' | תוכן גולשים",
-   "summary": "פעם הכדורגל האיטלקי ייצר חלוצים שהטילו אימה על הגנות בכל העולם, היום אפילו בליגה המקומית מתקשים למצוא אותם. המחזור הראשון בהיסטוריה של הסרייה א' שהסתיים ללא שער של שחקן איטלקי ממחיש את עומק המשבר של הנבחרת, שמחפשת את הדרך חזרה לבמה הגדולה. האם דור הכישרונות הצ…",
+   "title": "איטודיס מול מיציץ', ינאי נגד שחם: הפועל ת\"א בצומת דרכים",
+   "summary": "המאמן היווני יעמוד הערב (19:30) על הקווים מול נס ציונה, אך מעמדו מעורער מתמיד. השחקנים מעניקים לו גיבוי, היו\"ר מעוניין בפרידה, והמתיחות עם מיציץ' מעמידה את הבעלים מול דילמה מורכבת",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/b1czayrj7l",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/06/By11U11bMsfg/By11U11bMsfg_0_0_3000_1660_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/israelibasketball/article/hyk9nuzlxl",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/05/08/BkiTq99Abe/BkiTq99Abe_212_152_2329_1311_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +146,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "מאות תשובות של \"לא יודע\" ו\"לא זוכר\": הלחץ על מנכ\"ל אנבידיה גובר, טראמפ מגונן עליו",
-   "summary": "תמליל בן 253 עמודים חושף את תשובותיו של ג'נסן הואנג בתשאול בקונגרס בפרשת החשד להברחת שבבים לסין. בין היתר, הוא לא זכר אם ידע שהמודיעין הסיני מתעניין בשבבי החברה - ועורר את זעם המחוקקים כשטען כי מכירת שבבים מתקדמים לבייג'ינג תיטיב עם ארה\"ב. גם תומכיו של טראמפ י…",
+   "title": "בין עריפת ראשים לגז חנקן: כך מוציאים להורג בעולם - ומה צפוי בישראל",
+   "summary": "בשנה שעברה תועדו יותר מ-2,700 הוצאות להורג בעולם, שיא של יותר מארבעה עשורים: ביפן אסירים מגלים רק בבוקר שזה יומם האחרון, בארה\"ב חלקם רשאים לבחור כיצד יומתו - ובסעודיה עדיין משתמשים בשיטות מימי הביניים. כעת, כשבישראל כבר הוכשר אגף כליאה מיוחד לקראת יישום חוק עו…",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/byyzk5xeqg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/04/HygYMjex7l/HygYMjex7l_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/byigi8xexe",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/HkqV71Wg7e/HkqV71Wg7e_0_0_850_479_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,15 +160,29 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "דיווח: איראן הפילה מטוס F-16 אמריקני ליד הורמוז, סירה רובוטית חילצה את הטייס",
-   "summary": "מטוס קרב אמריקני התרסק במהלך משימה סמוך לנתיב השיט האסטרטגי, ולפי \"וושינגטון פוסט\" בפנטגון מעריכים כי הוא נפגע מטיל קרקע-אוויר איראני. במבצע החילוץ המורכב השתתפו כלי טיס רבים וסירה אוטונומית, טראמפ: \"מצבו של הטייס מצויין. אנחנו לא יודעים אם המטוס נפגע או שהיית…",
+   "title": "כשח\"כ בוחר למרוד: משישיית \"ביחד\" שהדהימה את נפתלי בנט - ועד משה דיין",
+   "summary": "המהלך השבוע טלטל את המערכת הפוליטית והמחיש שהחלטה של ח\"כ בודד או קבוצה קטנה יכולה לשנות את מסלול המדינה. וזו כמובן לא הייתה הפעם הראשונה: מהמעבר הדרמטי מהעבודה לליכוד אחרי המהפך של 1977, דרך התרגיל המסריח של 1990, ועד אורלי לוי, עמיחי שיקלי ועידית סילמן. רשימה…",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/r1hgt6egmx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2023/06/04/Bk6eYdc83/Bk6eYdc83_0_34_3000_1689_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/byihcygxxg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/SyaV47Wgmg/SyaV47Wgmg_0_0_850_479_0_medium.jpg",
    "stats": [
     [
      "מקור",
      "ynet - חדשות"
+    ]
+   ]
+  },
+  {
+   "section": "AI",
+   "title": "אולי די כבר עם ה-LeetCode?!",
+   "summary": "לאחרונה שוחחתי עם כמה מפתחים בכירים שהתראיינו בחברות שונות. הם תיארו מבחני קוד מוכרים: שאלות אלגוריתמיות, תרגילים מבודדים, LeetCode ומשימות בית. מה שהפתיע אותי היה עד כמה המבחנים האלה כמעט לא בחנו עבודה עם AI, גם כשהמועמדים היו צפויים להשתמש בו אחרי שיצטרפו לח…",
+   "source": "גיקטיים",
+   "link": "https://www.geektime.co.il/coding-interviews-ai-era-guide/",
+   "image": null,
+   "stats": [
+    [
+     "מקור",
+     "גיקטיים"
     ]
    ]
   },
@@ -192,20 +206,6 @@ window.NEWS_DATA = {
    "summary": "עבור מפתחי אינדי, Steam Next Fest הוא הזדמנות לשים דמו חינמי מול שחקנים, לקבל פידבק ולהיכנס ל-Wishlist שלהם עוד לפני ההשקה. אבל מי מהם שתכננו להיכנס לאירוע שתוכנן להתקיים בעוד כחודשיים יצטרכו לחכות, כי כל \"מפתח AI\" שהחליט ליצור משחק עם קלוד חנק את Steam. לא עו…",
    "source": "גיקטיים",
    "link": "https://www.geektime.co.il/steam-cancels-indie-event-due-to-slop-overload/",
-   "image": null,
-   "stats": [
-    [
-     "מקור",
-     "גיקטיים"
-    ]
-   ]
-  },
-  {
-   "section": "AI",
-   "title": "ישראל רוצה להגיע לחלל, אבל הרגולציה תשאיר אותה על הקרקע",
-   "summary": "ישראל, מעצמת טכנולוגיה עולמית, היא אחת המדינות המפותחות היחידות שאין בהן חוק ייעודי לפעילות בחלל. תזכיר חוק החלל החיצון, התשפ\"ז-2027, שפרסם בשבוע שעבר משרד החדשנות, המדע והטכנולוגיה, אמור לשנות זאת. הכיוון המסתמן נכון, אבל כמה מההוראות בנוסח המוצע עלולות להשיג…",
-   "source": "גיקטיים",
-   "link": "https://www.geektime.co.il/israel-space-law-regulation-startups/",
    "image": null,
    "stats": [
     [
