@@ -1,26 +1,26 @@
 window.NEWS_DATA = {
  "date": "יום שני, 21 בדצמבר 2026",
  "date_he": "21/12/2026",
- "updated": "08:06",
+ "updated": "18:24",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "פרשת ההתעללות בגן באריאל: סייעת שנחקרה בעבר נעצרה שוב",
-  "summary": "יותר מחודש אחרי הגשת האישום על התעללות קשה נגד מנהלת מעון \"לוצ'יק\" ושתי מטפלות, נעצרה עובדת נוספת, תושבת העיר בת 44 ששוחררה עם תחילת החקירה. המשטרה: משקיעים מאמצים לבחון את ההתנהלות בגן גם בתשפ\"ו",
-  "link": "https://www.ynet.co.il/news/article/r1ci9iizml",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/08/rkzUfFjpaMg/rkzUfFjpaMg_0_0_3000_1689_0_medium.jpg"
+  "title": "אליסף פרץ ביקש מאיזנקוט תשובות על מתווה הגיוס: \"אמרנו שנביא שיח אחר\"",
+  "summary": "הח\"כ שהצביע נגד הקמת הממשלה ביקש בישיבת סיעת \"ישר\" להתייחס לחוות הדעת שלפיה המתווה לא יביא לגיוס חרדים, וכן לביקורת של ליברמן נגד האוצר. שרת האוצר: \"אנשי המקצוע ימשיכו להגיד את דעתם, גם אם אנחנו חלוקים עליהם\". השר גינזבורג: \"לא נרמוס את הפקידות כמו בממשלה הקוד…",
+  "link": "https://www.ynet.co.il/news/article/hjsrgyvbmg",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/07/B1qLZ004lmx/B1qLZ004lmx_0_0_850_479_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
-   "title": "עתלית · 19.5° / 13.5°",
-   "summary": "כרגע 16.2°, לחות 37%, רוח 18.5 קמ״ש. סיכוי משקעים 0%.",
+   "title": "עתלית · 20.3° / 13.5°",
+   "summary": "כרגע 15.9°, לחות 40%, רוח 9.4 קמ״ש. סיכוי משקעים 0%.",
    "source": "Open-Meteo · השירות המטאורולוגי",
    "link": "",
    "stats": [
     [
      "מקסימום",
-     "19.5°"
+     "20.3°"
     ],
     [
      "מינימום",
@@ -28,12 +28,12 @@ window.NEWS_DATA = {
     ],
     [
      "לחות",
-     "37%",
-     37
+     "40%",
+     40
     ],
     [
      "רוח",
-     "18.5 קמ״ש"
+     "9.4 קמ״ש"
     ],
     [
      "סיכוי גשם",
@@ -51,24 +51,24 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
+     "Maccabi Kavilio Jaffa נגד SC Ashdod",
+     "1:1 · מחצית שנייה"
+    ],
+    [
+     "Hapoel Kfar Shalem נגד Bnei Yehuda",
+     "2:2 · מחצית שנייה"
+    ],
+    [
+     "Ironi Modiein נגד Hapoel Kfar Saba",
+     "1:1 · מחצית שנייה"
+    ],
+    [
      "Beitar Haifa נגד Ironi Ariel",
      "5:0 · הסתיים"
     ],
     [
      "MS Tzeirei Kfar Kana נגד Ahva Kfar Manda",
      "3:0 · הסתיים"
-    ],
-    [
-     "Bnei Jaljulia נגד Beitar Petah Tikva",
-     "0:4 · הסתיים"
-    ],
-    [
-     "Maccabi Osafia נגד MS Netanya",
-     "3:0 · הסתיים"
-    ],
-    [
-     "M.S Ramla נגד Maccabi Ironi Netivot",
-     "5:2 · הסתיים"
     ]
    ]
   },
@@ -81,34 +81,34 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Schalke 04 נגד Borussia Mönchengladbach",
-     "2:1 · הסתיים"
+     "Imishli נגד Sabah",
+     "0:5 · הסתיים"
     ],
     [
-     "Atalanta נגד Napoli",
+     "Ethiopia Nigd Bank נגד Hadiya Hossana",
+     "0:0 · הסתיים"
+    ],
+    [
+     "Negele Arsi Ketema נגד Welwalo Adigrat Uni",
+     "2:0 · הסתיים"
+    ],
+    [
+     "Al Hilal Club Karma נגד Amal Atbara",
      "2:2 · הסתיים"
     ],
     [
-     "Deportivo A Coruña נגד Real Madrid",
-     "0:3 · הסתיים"
-    ],
-    [
-     "Humble Lions נגד Tivoli Gardens",
-     "0:1 · הסתיים"
-    ],
-    [
-     "Treasure Beach Fc נגד Molynes United",
-     "נדחה"
+     "Safa Baku נגד Qarabag Agdam",
+     "2:2 · הסתיים"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "מסי גנב את ההצגה: מופע אגדות במשחק הפרידה מקרלוס טבס בארגנטינה",
-   "summary": "יותר מארבע שנים אחרי שהודיע על פרישה, חלוץ העבר הארגנטינאי זכה למשחק פרידה בהשתתפות שורה ארוכה של אגדות כדורגל. \"האפאצ'י\" כבש צמד במדי כל אחת מהקבוצות, בישל לפרעוש וריגש עם מחווה מיוחדת למראדונה. גם גיגס סיפק שער ענק, ופאלרמו כמעט שיחזר את הסיוט מ-1999",
+   "title": "דקה 58: כפר שלם - בני יהודה 2:2",
+   "summary": "ליגת לאומית, מחזור 17: טפר העלה את המארחת ליתרון מהיר, אך נחמני השווה ועאמר השלים את המהפך בשער ענק. יפו - אשדוד 1:1, מודיעין - כפר סבא 1:1",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldsoccer/article/b100eosu11xl",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/r1K2uSUZmg/r1K2uSUZmg_714_57_1522_857_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one542368",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/one1905353/one1905353_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +118,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "שני המאמנים הגיעו כברירת מחדל, רק אחד הפך לקונצנזוס | הקלאסיקו הישראלי",
-   "summary": "קני מילר קיבל את המפתחות במכבי ת\"א בהמלצת השחקנים, רן בן שמעון אפילו לא היה ברשימת המועמדים של מכבי חיפה. הערב (20:30) בסמי עופר ייפגשו הסקוטי שנהנה מגיבוי מקיר לקיר בקריית שלום ומאמן הנבחרת לשעבר, שניצל את המשבר בכפר גלים כדי להבהיר מי הבוס. על מעמד, משמעת וה…",
+   "title": "הטוב, הרע והלא נורא: מה למדנו השבוע על שלוש הגדולות של הכדורסל הישראלי",
+   "summary": "מכבי ת\"א עם שאלות קשות על בניית הסגל וההתנהלות המקצועית, הפועל ת\"א עם ציפיות גדולות מג'ארד באטלר והפועל ירושלים עם חשש שההצלחה הנוכחית מסתירה בעיות לקראת השלבים המכריעים. שלוש קבוצות, שלוש תמונות מצב",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/hy9qythbqe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/28/rJoJ3K001ml/rJoJ3K001ml_149_242_2066_1163_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/hjevm2lzme",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/S1k11ApUbQl/S1k11ApUbQl_0_0_850_479_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +132,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "ההישג של אמבאפה ביום הולדתו – והעימות של ויניסיוס עם הקהל | צפו",
-   "summary": "הצרפתי ציין את יום הולדתו ה-28 עם הישג חסר תקדים בליגה הספרדית ב-0:3 של ריאל מדריד על אה קורוניה. הברזילאי שוב סופסל, התעמת עם אוהד במהלך החימום וספג קריאות \"שחקן ספסל\". מוריניו הודה כי \"כואב לי הלב להשאיר אותו בחוץ\", ולא ויתר על עקיצה לשופטים",
+   "title": "\"חמאס, חמאס, יהודים לגז\": התיעוד המזעזע מאוהדי פיינורד",
+   "summary": "התנועה למאבק באנטישמיות פרסמה סרטון מטריד מההכנות לקלאסיקר ההולנדי מול איאקס, שבו נראים גם ילדים צעירים מצטרפים לקריאות אנטישמיות קשות. בתיעוד נוסף נשמע אוהד מאיים: \"מחר אבעט למוות בכל יהודי מ***ן\". גם במהלך המשחק נרשמו תקריות מכוערות",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldsoccer/article/rkokxslwxe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/BJ11NWBLbQl/BJ11NWBLbQl_153_50_2675_1506_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/worldsoccer/article/r1uuvcibxg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/HJtLPRIZQl/HJtLPRIZQl_141_212_773_435_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +146,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "מסוק ימי ודחפורי D9 חדשים הגיעו לישראל: צפו בתיעוד",
-   "summary": "יותר מ-3,700 טונות של ציוד הגיעו לישראל על גבי שתי אוניות, בשיתוף גורמים בצה\"ל ובמשרד הביטחון, יחד עם גרמניה וארה\"ב. האוניות נשאו רכבים טקטיים, משאיות צבאיות, דחפורים וציוד נוסף. משרד הביטחון: \"הרכבת האווירית והימית היא מאמץ מתמשך להבטחת היתרון האיכותי-אסטרטגי…",
+   "title": "מפגינים נגד הממשלה חוסמים לסירוגין את הכניסה לי-ם, המשטרה: \"מחאה לא חוקית\"",
+   "summary": "הכניסה לבירה באזור גשר המיתרים נחסמה לסירוגין, אחרי שכ-200 מפגינים תומכי האופוזיציה הפרו את הסדר במקום וגרמו לפקקים, ביניהם נערים וילדים. מכת\"זית הגיעה לאזור, שוטרים פועלים בכוח לפינוי המוחים: \"הפריעו לתנועה ולשגרת החיים במקום\"",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/syc6vl811xe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/r1HwDLLWmg/r1HwDLLWmg_134_23_1009_568_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/sj3vujpbmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/SkeGSS1vZml/SkeGSS1vZml_0_0_825_464_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,11 +160,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "תוגברה האבטחה על יאיר גולן: \"רמת האיום הנשקפת לו - הגבוהה ביותר\"",
-   "summary": "לשכת השר עדכנה כי האבטחה תוגברה \"לנוכח עלייה באיומים הממשיים לרצח\". אמש נשרף עץ ליד ביתו",
+   "title": "מושכים את בלם החירום, ויורדים למסילה: תיעוד הכאוס ששיתק את הרכבות בת\"א",
+   "summary": "במשך שלוש שעות הושבתה תנועת הרכבות בתל אביב בעקבות ירידת מפגינים למסילה. שרת התחבורה קרן טרנר חשפה את התיעוד מתוך הקרונות, שבו נראים רגעי הכאוס והלחיצה על לחצני החירום שהביאה לעצירת הרכבת. צפו בתיעוד",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/b1ktsi8b7g",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/Syyuj11B11Qx/Syyuj11B11Qx_501_39_497_280_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/byhwf1pz7x",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/S1XTtkD11mx/S1XTtkD11mx_173_0_312_176_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -173,12 +173,54 @@ window.NEWS_DATA = {
    ]
   },
   {
+   "section": "AI",
+   "title": "Antitrust Pressure Forces Meta to Unblock Rival AI Assistant Instinct on WhatsApp Israel",
+   "summary": "Four days ago, an Israeli court came down hard on Meta, ordering the tech giant to allow competing AI agents on WhatsApp after it began blocking Instinct. Meta initially attacked the ruling and held off on restoring Instinct's access – but now, at least for th…",
+   "source": "גיקטיים",
+   "link": "https://www.geektime.co.il/antitrust-pressure-forces-meta-to-unblock-rival-ai-assistant-instinct-on-whatsapp-israel/",
+   "image": null,
+   "stats": [
+    [
+     "מקור",
+     "גיקטיים"
+    ]
+   ]
+  },
+  {
+   "section": "AI",
+   "title": "הלקוח שורף טוקנים בלי לשלם – וחברות AI נמצאות בבעיית תמחור",
+   "summary": "מאת אור ארנון אם אתם מנהלי מוצר בחברת AI, אתם בטח מכירים את הרגע הזה: מישהו מצוות הכספים שואל למה לקוח שהתשלום שלו נכשל לפני שבועיים עדיין שורף טוקנים במוצר. באותו שבוע, לקוח אחר פותח טיקט לתמיכה כי הוא טען קרדיטים, אך הגישה לפיצ'רים לא נפתחה. שתי התקלות האלה …",
+   "source": "גיקטיים",
+   "link": "https://www.geektime.co.il/ai-product-pricing-billing-and-entitlements-integration/",
+   "image": null,
+   "stats": [
+    [
+     "מקור",
+     "גיקטיים"
+    ]
+   ]
+  },
+  {
+   "section": "AI",
+   "title": "עכשיו OpenAI עוצרת פיתוח מודל לאחר שהאייג'נטים ניסו להתחתן ולהביא ילדים",
+   "summary": "לרוב, כשניסוי AI פנימי משתבש, אנחנו שומעים על סוכנים שמנסים לפרוץ החוצה מה-Sandbox או לפרוץ למערכות של גורמים חיצוניים, אבל ב-OpenAI נתקלו השבוע בתרחיש מוזר הרבה יותר: עשרות סוכנים שהיו אמורים לבצע אופטימיזציה לשבבים, אבל בזמן שחיכו לתשובות מהכלים שלהם החליטו …",
+   "source": "גיקטיים",
+   "link": "https://www.geektime.co.il/openai-internal-model-tried-to-arrange-a-wedding/",
+   "image": null,
+   "stats": [
+    [
+     "מקור",
+     "גיקטיים"
+    ]
+   ]
+  },
+  {
    "section": "בידור",
-   "title": "אחרי 33 שנה: ציפי פינס תסיים את תפקידה כמנכ\"לית תיאטרון בית ליסין",
-   "summary": "",
+   "title": "קשיים במשא ומתן בין רביב דרוקר לערוץ 13",
+   "summary": "בין דרוקר להנהלה החדשה מתנהל משא ומתן במטרה להמשיך את עבודתו בערוץ, אך לפי גורמים המעורים בפרטים, יש עדיין מחלוקת ביניהם בקשר לתוכנית \"המקור\"",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/ryxasuuzql",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2018/08/09/8706045/8706045_306_180_449_253_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/rykiq9uzxl",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/07/11/BybO55aDA/BybO55aDA_232_41_869_489_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -188,11 +230,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "ג'ון טורטורו: \"ג'ואל ואית'ן כהן עשו לי בר מצווה\"",
-   "summary": "ג'ון טורטורו, מהשחקנים המזוהים ביותר עם סרטי האחים כהן, חוזר בדרמה החדשה \"הכייס האחרון בניו יורק\" לתפקיד ראשי מאופק ומרגש. בריאיון לרגל הסרט הוא מספר על החב\"דניקים שמשוכנעים שהוא יהודי, על ניו יורק שהפכה לחלק בלתי-נפרד ממנו - ועל הקשר המיוחד שלו עם האחים כהן: …",
+   "title": "השינוי של שר התרבות והספורט: \"השפה הערבית נדרשת לצד העברית\"",
+   "summary": "גלעד קריב, שר התרבות והספורט, הודיע כי לוגו המשרד יכלול גם את השפה הערבית - זאת לצד הכיתוב בעברית ואנגלית. \"למשרד התרבות והספורט תפקיד מכונן בקידום ערכים דמוקרטיים ובטיפוח סובלנות וכבוד הדדי בין אדם לאדם\"",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/bj9m4hrbqg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SJcsLSBWQl/SJcsLSBWQl_0_215_3000_1689_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/sy5ny98z7x",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/H1WWqr6xQl/H1WWqr6xQl_0_61_1280_721_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -202,11 +244,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "להחזיר את הביץ' / דנה ספקטור",
-   "summary": "פתאום הבנתי - אני לא סתם נחמדה, אני מוחקת את עצמי",
+   "title": "\"בציבור הדתי לא תמיד מבינים שסטנדאפ בהכרח יעבור גבול. אבל לרוב גם מרבנים אני מקבל אהבה\"",
+   "summary": "עם אבא רב, לימודים בישיבת הסדר ועבודה כמורה וכבנקאי, הדרך של יאיר יעקבי כבר נסללה - אבל אז הוא מצא את עצמו דווקא בסטנדאפ והפך עם אנדרדוס לאחד הקולות הקומיים הבולטים בציבור הדתי. לרגל מחזה חדש שנולד לאחר מות אביו ויעלה בפסטיבל תיאטרון קצר בצוותא, הוא מדבר על הא…",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/yokra14989672",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/04/10/ryGYJ3JEgR/ryGYJ3JEgR_0_0_1920_1080_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/ryqiumszmx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/SkH8QoMWW7e/SkH8QoMWW7e_649_201_1497_843_0_medium.jpg",
    "stats": [
     [
      "מקור",
