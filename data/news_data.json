@@ -1,20 +1,20 @@
 {
  "date": "יום שלישי, 22 בדצמבר 2026",
  "date_he": "22/12/2026",
- "updated": "16:19",
+ "updated": "21:44",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "עוד לפני החלטת הממשלה: צה\"ל חדל לעצור עריקים חרדים בפעילות יזומה",
-  "summary": "הממשלה רק אישרה הקמת ועדה שתבחן מחדש את אכיפת הגיוס, אבל כבר כחודשיים שבצה\"ל לא מבצעים מעצרים יזומים. כ-30 עריקים חרדים שוהים כיום בכלא הצבאי, כולם נעצרו בעקבות מפגשים אקראיים עם שוטרים, בין היתר בבדיקת רישיונות. דובר צה\"ל: \"מדיניות האכיפה לא השתנתה\"",
-  "link": "https://www.ynet.co.il/news/article/h111fcy0011mg",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/04/SkMxSzeloGg/SkMxSzeloGg_302_25_1041_586_0_medium.jpg"
+  "title": "כשחדרי הלב אינם מסונכרנים",
+  "summary": "האם ייתכן שדווקא העובדה שזכינו להיוולד ולחיות במדינת ישראל הפכה את הציונות עבורנו למובנת מאליה?",
+  "link": "https://www.ynet.co.il/news/article/bjgtawuzme",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/12/30/ryGVF8qW4Wg/ryGVF8qW4Wg_0_0_1000_563_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
    "title": "עתלית · 21.6° / 14.9°",
-   "summary": "כרגע 19.6°, לחות 32%, רוח 16.2 קמ״ש. סיכוי משקעים 0%.",
+   "summary": "כרגע 18.5°, לחות 33%, רוח 15.9 קמ״ש. סיכוי משקעים 0%.",
    "source": "Open-Meteo · השירות המטאורולוגי",
    "link": "",
    "stats": [
@@ -28,12 +28,12 @@
     ],
     [
      "לחות",
-     "32%",
-     32
+     "33%",
+     33
     ],
     [
      "רוח",
-     "16.2 קמ״ש"
+     "15.9 קמ״ש"
     ],
     [
      "סיכוי גשם",
@@ -81,34 +81,34 @@
    "image": null,
    "stats": [
     [
-     "Sumqayit נגד FC Kapaz",
-     "1:0 · מחצית שנייה"
+     "Rayong FC נגד Sisaket FC",
+     "4:1 · הסתיים"
     ],
     [
-     "Petrol Asyut נגד ENPPI",
-     "0:1 · מחצית שנייה"
+     "Bangkok United נגד Chiangrai United",
+     "0:1 · הסתיים"
     ],
     [
-     "Abo Qir Semad נגד Wadi Degla",
-     "0:0 · מחצית שנייה"
+     "Mbarara City נגד Bul",
+     "1:0 · הסתיים"
     ],
     [
-     "Chapelton נגד Montego Bay Utd",
+     "Maroons נגד Express Fc",
      "2:1 · הסתיים"
     ],
     [
-     "Arnett Gardens נגד Racing United",
-     "2:0 · הסתיים"
+     "Police נגד URA SC",
+     "0:1 · הסתיים"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "ב-ESPN קבעו: זה הסכום שדני אבדיה אמור להרוויח",
-   "summary": "הישראלי נבחר לחמישייה הראשונה של שחקני ה-NBA שמספקים את התמורה הגבוהה ביותר ביחס לשכרם. לפי המודל של הרשת האמריקאית, שוויו גבוה פי שלושה מחוזהו הנוכחי - שעומד על 13.1 מיליון דולר וצפוי לרדת ל-11.9 מיליון בעונה הבאה",
+   "title": "ניצחונות חוץ גדולים לאולימפיאקוס ופנרבחצ'ה",
+   "summary": "המוליכה הביסה 71:94 את באיירן, שאראס וחניכיו חגגו ניצחון חמישי ברצף ב-71:90 על בשיקטאש בדרבי הטורקי. ברצלונה שבה לנצח עם 85:93 על וילרבאן",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldbasketball/article/hy2xyxuzxe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/18/HJ6gBQMWXl/HJ6gBQMWXl_322_29_2381_1341_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one542501",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/one1905517/one1905517_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +118,11 @@
   },
   {
    "section": "כדורגל",
-   "title": "הפועל ר\"ג שלי סידרה כנראה למכבי ת\"א אליפות | תוכן גולשים",
-   "summary": "בחלומות הכי פרועים שלי לא דמיינתי שנחזור מפיגור בטרנר ונפרק את באר שבע. עכשיו, כשהאדומים מהדרום ממשיכים להתרסק וגם היריבות האחרות מאבדות גובה, יש לי תחושה שהשאלה היחידה שנותרה פתוחה היא אם הצהובים יסיימו את העונה עם דאבל. גם לכם יש מה להגיד? שלחו לנו טורים לכת…",
+   "title": "בבכורה של סקריולו: הפועל ת\"א גברה על פרטיזן",
+   "summary": "התחלה חדשה: לאחר שני הפסדים רצופים ביורוליג ופיטורי איטודיס, האדומים חזרו לנצח במשחקו הראשון של האיטלקי אחרי 90:101 על הסרבים. 20 נק' ללידיי",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/ryavv2i11xg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/ByXSl1arZXl/ByXSl1arZXl_0_332_2716_1503_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one542438",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/one1905555/one1905555_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +132,11 @@
   },
   {
    "section": "כדורגל",
-   "title": "הטרגדיה שהסתיימה בהרשעה: הרופא של מראדונה נשלח ל-10 שנות מאסר",
-   "summary": "בית המשפט בארגנטינה הרשיע פה אחד את ששת אנשי הצוות שטיפלו באגדת הכדורגל לפני מותו בנובמבר 2020. הפסיכיאטרית אגוסטינה קוסאצ'וב נידונה לתשע שנות מאסר  והמתאמת הרפואית לשמונה. בני משפחתו של מראדונה פרצו בבכי עם הקראת פסק הדין",
+   "title": "בן שרף חוזר ל-NBA אחרי שלושה שבועות בליגת הפיתוח",
+   "summary": "הרכז הישראלי הוחזר לסגל ברוקלין נטס אחרי תקופה שבה רשם שני דאבל-דאבלים בשבעה משחקים בג'י-ליג. בהופעתו האחרונה סיפק 15 נקודות, 10 אסיסטים וחמש חטיפות בניצחון לונג איילנד",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldsoccer/article/bjmrdm0011ml",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/By78FfuWQe/By78FfuWQe_0_0_3000_1689_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/worldbasketball/article/rjrbkxo11mg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/04/11/SyFkjIw311l/SyFkjIw311l_0_91_3000_1689_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +146,11 @@
   },
   {
    "section": "פוליטיקה",
-   "title": "גבר נהרג בהתהפכות רכב שטח בנגב",
-   "summary": "גבר כבן 30 נמצא ללא רוח חיים ועם חבלות בראשו סמוך לבאגי שהתהפך ליד ביר הדאג' שבצפון הנגב, צוות מד\"א קבע את מותו במקום. צעיר כבן 20 פונה לבית החולים במצב קשה אך יציב",
+   "title": "איחוד האמירויות נגד האופוזיציה בישראל: \"מתבטאים בגזענות נגד אזרחים ערבים\"",
+   "summary": "\"אנו מגנים בחריפות התבטאויות עוינות נגד אזרחים ערבים בישראל מצד פוליטיקאים מסוימים בירושלים\", מסר משרד החוץ האמירתי, שקרא לממשלה \"להעמיד לדין את האחראים\"",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/bybga11dwqg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/ByxbkMd11ml/ByxbkMd11ml_0_510_2250_1267_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/h1hpzwdw7g",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2018/01/28/8312292/8312292_33_5_565_318_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,11 +160,11 @@
   },
   {
    "section": "פוליטיקה",
-   "title": "התקיפה שלא הייתה: השאלות החמורות שנתניהו יצטרך להשיב עליהן בוועדה",
-   "summary": "רה\"מ לשעבר רצה לתקוף את איראן גם בלי ארה\"ב והורה לצה\"ל להיערך לכך, חרף הסתייגות הרמטכ\"ל וללא אור ירוק מטראמפ. איזנקוט מעיד שלמד על ההנחיה רק בדיעבד, וטוב עשה שהנחה לבדוק את המקרה בוועדה חסויה בכנסת, לשם נתניהו כבר הודיע שיגיע. כעת צריך לברר: כיצד התקבלה ההחלטה…",
+   "title": "ארבע זירות על השולחן במאר-א-לאגו: פסגת איזנקוט וטראמפ יוצאת לדרך",
+   "summary": "ראש הממשלה איזנקוט צפוי להגיע בשעה הקרובה לאחוזתו של נשיא ארה\"ב בפלורידה - למבחן מדיני ראשון ומשמעותי פחות משבועיים מאז השבעתו. הלו\"ז המלא - והנושאים שעל הפרק",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/rjarle00w7x",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/rkNqqldWXg/rkNqqldWXg_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/hkmhyhobxx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/HkNjCbvZQl/HkNjCbvZQl_0_0_850_479_0_medium.jpg",
    "stats": [
     [
      "מקור",
