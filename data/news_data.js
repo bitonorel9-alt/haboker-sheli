@@ -1,39 +1,39 @@
 window.NEWS_DATA = {
  "date": "יום רביעי, 23 בדצמבר 2026",
  "date_he": "23/12/2026",
- "updated": "16:07",
+ "updated": "21:43",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "ברזיל מסכלת פיגועים לפני השבעת לולה, \"מופע דמעות\" של נשיא ארגנטינה בפרלמנט",
-  "summary": "שבועיים לפני הטקס בברזיליה שאליו יגיעו כחצי מיליון איש פשטה המשטרה על יעדים ב-8 מדינות, כולל ריו דה ז'ניירו, ועצרה 15 חשודים. בסאו פאולו נתפס מטען עם מסמרים, בתכתובות הוזכרו כיעדים המטרו, הקונגרס וארמון הנשיאות. ברקע: חשש שתומכי בולסונרו ישחזרו את הפרעות מ-202…",
-  "link": "https://www.ynet.co.il/news/article/byxszwfzmg",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/HyECDDKZXx/HyECDDKZXx_0_0_850_479_0_medium.jpg"
+  "title": "נעצר חשוד בהסתה אחרי התחקיר על הארגון שמובילו קרא \"ללבות שנאה\"",
+  "summary": "תושב חריש נעצר לחקירה אחרי התחקיר שעסק בתנועת \"דור הניצחון\". מובילה קרא \"להשתולל, להרתיח את הטמפרטורה\", ואחר כך דיבר על \"להדליק את הביביסטים\". חבר אחר אמר אחרי הקמת הממשלה: \"ישראל תחת מתקפה, מלחמת כל בכל\"",
+  "link": "https://www.ynet.co.il/news/article/rkaan3ybqx",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/rkW4hovdZ7g/rkW4hovdZ7g_0_0_1280_613_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
-   "title": "עתלית · 23.0° / 17.6°",
-   "summary": "כרגע 21.5°, לחות 32%, רוח 10.5 קמ״ש. סיכוי משקעים 0%.",
+   "title": "עתלית · None° / None°",
+   "summary": "כרגע None°, לחות None%, רוח None קמ״ש. סיכוי משקעים 0%.",
    "source": "Open-Meteo · השירות המטאורולוגי",
    "link": "",
    "stats": [
     [
      "מקסימום",
-     "23.0°"
+     "None°"
     ],
     [
      "מינימום",
-     "17.6°"
+     "None°"
     ],
     [
      "לחות",
-     "32%",
-     32
+     "None%",
+     0
     ],
     [
      "רוח",
-     "10.5 קמ״ש"
+     "None קמ״ש"
     ],
     [
      "סיכוי גשם",
@@ -81,8 +81,12 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Al Masry נגד El Gounah",
-     "2:0 · מחצית"
+     "Portmore United נגד Cavalier FC",
+     "2:0 · מחצית שנייה"
+    ],
+    [
+     "Tivoli Gardens נגד Treasure Beach Fc",
+     "4:2 · מחצית שנייה"
     ],
     [
      "Rasisalai United נגד Prachuap FC",
@@ -95,20 +99,16 @@ window.NEWS_DATA = {
     [
      "Uthai Thani נגד Buriram United",
      "1:1 · הסתיים"
-    ],
-    [
-     "Al-Abbassieh נגד Al Ansar",
-     "1:2 · הסתיים"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "אחרי הפיצוץ וההשעיה: אלי דסה חזר לאימוני מכבי חיפה",
-   "summary": "המגן נפגש הבוקר עם רן בן שמעון וליאור רפאלוב, לקח אחריות על התנהלותו ויישר את ההדורים עם השניים. במועדון החליטו לאפשר לו לשוב לאימונים: \"ההצלחה של הקבוצה היא הדבר החשוב ביותר\"",
+   "title": "לא נשברה: חולון ניצחה בשולה והעפילה לפלייאין",
+   "summary": "החבורה של ברנר איבדה יתרון של 20 נקודות, אבל התעשתה בזמן וניצחה 68:73 בזכות דאבל דאבל של סאנוגו וסלים חשובים בקלאץ', והבטיחה עלייה לשלב הבא",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/israelisoccer/article/sybawsfwmx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/r14loSFWQx/r14loSFWQx_0_76_1249_704_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one542528",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/10/28/one1895318/one1895318_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +118,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "כך כבשה מנצ'סטר סיטי את שוק ההעברות העולמי | תוכן גולשים",
-   "summary": "איך המועדון שחשוד בהונאה הפיננסית הגדולה ביותר בהיסטוריה של הספורט הצמיח את המודל העסקי המוצלח ביותר בעולם הכדורגל. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
+   "title": "ליאל עבדה נפרד משארלוט, חמש קבוצות באנגליה בעקבותיו",
+   "summary": "שחקן הכנף הישראלי הפך לשחקן חופשי אחרי שלוש עונות ב-MLS ועשוי לחזור לכדורגל האירופי כבר בינואר. מוליכת הצ'מפיונשיפ מידלסברו בין המתעניינות, גם קבוצות מספרד, הולנד ופורטוגל עוקבות. עבדה נפרד בהתרגשות: \"תמיד יהיה לה מקום מיוחד בליבי\"",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/r1b21aiwql",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/04/B1RqP7taGg/B1RqP7taGg_0_95_3000_1689_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/worldsoccer/article/byfv73fbqe",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/08/rJmFYgcapMl/rJmFYgcapMl_0_134_3000_1689_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +132,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "הלם בהולנד: כוכב הנבחרת ואיאקס לשעבר נשלח לשמונה שנות מאסר",
-   "summary": "קווינסי פרומס, שהורשע בסחר בסמים ודקירת בן דודו, לא הצליח לשכנע את בית המשפט לערעורים, שכינה את התנהלותו \"מחושבת ומתחמקת\". פרומס הוסגר מדובאי באמצע 2025 ומאז הוא מוחזק במעצר",
+   "title": "הרצף נעצר: מכבי ת\"א גברה 94:103 על אנדולו אפס",
+   "summary": "אחרי 4 משחקים בלי ניצחון באירופה וללא מדר וסורקין, הצהובים הצליחו לנצח את הטורקים בזכות בריחה בסיום. בולדווין בלט עם 24 נקודות, 22 לקלארק",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/worldsoccer/article/hj1od4tz7g",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/BkmKvNtb7e/BkmKvNtb7e_182_170_2536_1428_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/one542527",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/one1905674/one1905674_0_0_800_444_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +146,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "נהג פרץ מחסום, כביש 1 נסגר לשעות: נשלל חשד לרכב ממולכד באזור מעלה אדומים",
-   "summary": "כביש 1 נסגר לכ-3 שעות בשני הכיוונים באזור מחלף אדומים, לאחר שרכב פרץ את מחסום א-זעים לכיוון ירושלים - ובבדיקה התגלה חשד לקיומו של מטען. 2 שב\"חים נעצרו. המשטרה הכווינה את התנועה לכביש 437 וקראה לנהגים להימנע להגעה לאזור - לפני שנשללה הסכנה",
+   "title": "שרעבי למילואימניקים: מתחרט על חבירה לליברמן? נראה לי שהתשובה ברורה | תיעוד",
+   "summary": "במפגש עם לוחמי מילואים בבסיס בצפון, שטרם ברור אם עבר את האישורים הנדרשים, נשאל חבר הכנסת אם הוא מצטער על כך שרץ לכנסת תחת מפלגת ישראל ביתנו. \"הצבעתי נגד הממשלה, נראה לי שהתשובה ברורה\", השיב",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/hku1iwkzxe",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/SJ9dKvYWXe/SJ9dKvYWXe_211_402_399_225_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/hyney3fz7e",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/S1tIlhF11me/S1tIlhF11me_0_141_445_251_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,11 +160,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "איזנקוט נחת בישראל: \"הפגישה - גם על נושאים שלא פורסמו\"",
-   "summary": "רה\"מ סיים את ביקור הבזק בארה\"ב וימשיך לקריה בת״א, שם ייפגש עם שר הביטחון אביגדור ליברמן. לקראת נחיתתו בארץ כתב לחברי סיעתו כי שוחח עם טראמפ במשך כשעתיים בפורום מצומצם \"על סוגיות ביטחוניות משמעותיות לחיזוק האינטרסים הלאומיים של ישראל\". מחר יכנס את הקבינט המדיני…",
+   "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
+   "summary": "על פי ה\"ניו יורק טיימס\" המצור שהטיל צבא ארה\"ב על הרפובליקה האיסלאמית גרם לעצירה כמעט מוחלטת של ייצוא הנפט של איראן, שאף נאלצה לסגור כמה מבארות הנפט שלה. בכיר כלכלי בטהרן: נערכים לתקציב של \"אפס הכנסות מנפט\"",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/by0jiwtz7l",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/rylif4yYZQg/rylif4yYZQg_1_92_2048_1152_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/hjadnjt117g",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/04/28/S1gItp6TZg/S1gItp6TZg_0_89_1200_676_0_medium.jpg",
    "stats": [
     [
      "מקור",
