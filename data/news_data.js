@@ -1,26 +1,26 @@
 window.NEWS_DATA = {
  "date": "יום רביעי, 23 בדצמבר 2026",
  "date_he": "23/12/2026",
- "updated": "01:52",
+ "updated": "08:02",
  "lead": {
   "section": "פוליטיקה",
   "eyebrow": "הכותרת של הבוקר",
-  "title": "טראמפ נפגש עם איזנקוט: \"איראן? אין תוכנית מיידית; סיוע צבאי? ישראל לא צריכה\"",
-  "summary": "נשיא ארה\"ב קיבל לפגישה ראשונה את רה\"מ באחוזתו במאר-א-לאגו, טפח לו על השכם ולחץ את ידו. בתום הפגישה כינה טראמפ את איזנקוט \"לוחם\", וזה הודה לו על עמידתו לצד ישראל. טראמפ אמר שהוא מאמין שישראל תיסוג מסוריה, והבטיח: אם חמאס לא יפורז - אתמוך בכך שישראל תעשה זאת. לש…",
-  "link": "https://www.ynet.co.il/news/article/hkmhyhobxx",
-  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/SykRpF00WXl/SykRpF00WXl_0_0_3000_1689_0_medium.jpg"
+  "title": "הרצוג: \"ילד לא יכול לומר 'בשבילי נברא העולם' לבד. מישהו צריך להאמין בו\"",
+  "summary": "בפתח ועידת החינוך המיוחד של ynet ו\"ידיעות אחרונות\", סיפר הנשיא על ביקורו בכיתה בבני ברק שנפגעה מטיל איראני ב\"עם כלביא\". 260 ילדים מ-52 רשויות נשארו בבת אחת בלי המסגרת שלהם. \"עולם כזה אי אפשר להחליף\", אמר, וקרא לאנשי החינוך, הטיפול וההורים להיות האדם שמאמין בכל…",
+  "link": "https://www.ynet.co.il/news/article/rjsxh5dbml",
+  "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/05/rkK2DAF6Mx/rkK2DAF6Mx_0_102_3000_1689_0_medium.jpg"
  },
  "articles": [
   {
    "section": "מזג אוויר",
-   "title": "עתלית · 23.3° / 17.6°",
-   "summary": "כרגע 17.9°, לחות 34%, רוח 19.1 קמ״ש. סיכוי משקעים 0%.",
+   "title": "עתלית · 22.8° / 17.6°",
+   "summary": "כרגע 20.5°, לחות 30%, רוח 20.7 קמ״ש. סיכוי משקעים 0%.",
    "source": "Open-Meteo · השירות המטאורולוגי",
    "link": "",
    "stats": [
     [
      "מקסימום",
-     "23.3°"
+     "22.8°"
     ],
     [
      "מינימום",
@@ -28,12 +28,12 @@ window.NEWS_DATA = {
     ],
     [
      "לחות",
-     "34%",
-     34
+     "30%",
+     30
     ],
     [
      "רוח",
-     "19.1 קמ״ש"
+     "20.7 קמ״ש"
     ],
     [
      "סיכוי גשם",
@@ -81,34 +81,34 @@ window.NEWS_DATA = {
    "image": null,
    "stats": [
     [
-     "Mbarara City נגד Bul",
-     "1:0 · הסתיים"
-    ],
-    [
-     "Maroons נגד Express Fc",
-     "2:1 · הסתיים"
-    ],
-    [
-     "Police נגד URA SC",
-     "0:1 · הסתיים"
-    ],
-    [
-     "Al Rabita Al Saleem Dongla נגד Al Hilal Omdurman",
-     "0:1 · הסתיים"
-    ],
-    [
-     "Dabarosa SC New Halfa נגד Al Merghani",
+     "Ghazl El-Mehalla נגד Al Mokawloon Al Arab",
      "1:1 · הסתיים"
+    ],
+    [
+     "CR Belouizdad נגד JS Kabylie",
+     "1:1 · הסתיים"
+    ],
+    [
+     "Durban City נגד Chippa United",
+     "נדחה"
+    ],
+    [
+     "Rasisalai United נגד Prachuap FC",
+     "טרם התחיל"
+    ],
+    [
+     "Sukhothai FC נגד BG Pathum United",
+     "טרם התחיל"
     ]
    ]
   },
   {
    "section": "כדורגל",
-   "title": "\"אל תפחדו מהאנטישמיות, תפחדו מלא להיות הכי טובים\" | ריאיון",
-   "summary": "בשבוע שבו אוריין גורן סופג קריאות נאצה בספרד ואוהדים בהולנד מהללים את חמאס וקוראים \"יהודים לגז\", כינסנו ארבעה מדליסטים שפגשו את השנאה בזירה, שמעו אותה מהיציע ונתקלו בה אפילו בחדר האוכל בכפר האולימפי | שחר צוברי, שגיא מוקי, מורן סמואל ואורי ששון מספרים איך מתמו…",
+   "title": "בית הדין שוקל לא לאשר את עסקת הטיעון של הפועל ת\"א ובית\"ר | נחשף ב-ynet",
+   "summary": "במכתב שחתום על-ידי הדיין הראשי של בית הדין של ההתאחדות לכדורגל, נעם ליובין, נכתב כי ההסדר לפיו לשתי הקבוצות לא יופחתו נקודות עלול לא להתקבל בשל \"שאלת התאמת סעיפי האישום לחומרת היקף האירועים\"",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/hk4axpo11qx",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/H1bJT8OZQx/H1bJT8OZQx_0_218_1600_901_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/israelisoccer/article/hyl8qekbmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/rkNy9CpgQx/rkNy9CpgQx_0_0_3000_1689_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -118,11 +118,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "בת ה-13 שפרצה למגרש ללא חיג'אב - והפכה לסמל מחאה באיראן",
-   "summary": "כשנערה יורדת מהיציע לכר הדשא בטהרן עם שערה הפזור ומנערת מעליה את המאבטחות, זו כבר לא סתם הפרעה לסדר הציבורי, אלא הצהרה פוליטית שמזכירה את הטרגדיה של \"הנערה הכחולה\" ומציתה מחדש את מאבק זכויות הנשים ברפובליקה האסלאמית",
+   "title": "דרך חדשה? סקאריולו והפועל ת\"א אופטימיים: \"עשינו צעד אחד קדימה\"",
+   "summary": "האדומים פתחו את הקדנציה של המאמן האיטלקי ברגל ימין, עם ניצחון מרשים על פרטיזן בלגרד - שכלל שיא אסיסטים עונתי ושיתוף פעולה מעודד בין מיציץ' לבראיינט: \"יש לנו פוטנציאל גדול\"",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/r1i4yudwxl",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/SJ113K8Ob7e/SJ113K8Ob7e_62_265_939_529_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/israelibasketball/article/syhewrd11qx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/B1WKbZUdZmg/B1WKbZUdZmg_106_258_753_424_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -132,11 +132,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "כדורגל",
-   "title": "העונה החלומית נמשכת: לאציו זכתה בסופר קאפ",
-   "summary": "מוליכת הליגה האיטלקית גברה 1:2 על אינטר בסן סירו מצמד של איסאקסן, נקמה בה על ההפסד בגמר הגביע וחגגה זכייה שישית במפעל וראשונה אחרי שבע שנים",
+   "title": "לגשת להזדמנות בלי לפחד | תוכן גולשים",
+   "summary": "ספורט תחרותי לא סובל חלל ריק של אחריות – או שלוקחים פיקוד, או שמוכרים תירוצים. בסופו של דבר, כל אחד נמדד ברגע שבו הוא צריך לגשת למרכז הבמה. גם לכם יש מה להגיד? שלחו לנו טורים לכתובת: kick@ynet.co.il",
    "source": "ynet - ספורט",
-   "link": "https://www.ynet.co.il/sport/article/one542512",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/22/one1905558/one1905558_0_0_800_444_0_medium.jpg",
+   "link": "https://www.ynet.co.il/sport/article/rjwxihlzxx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/Bkg64qYZZQg/Bkg64qYZZQg_0_336_1179_664_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -146,11 +146,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "הרצוג והיועמ\"שית נפגשו לדיון על סיום משפט נתניהו: זה הפתרון של הנשיא",
-   "summary": "כחודש אחרי שהרכב השופטים העריך שסיכויי הרשעת נתניהו בתיק 4000 נמוכים והביעו ספק אם האישום בתיק 2000 מגלה עבירה, נפגשו בהרב-מיארה והנשיא הרצוג לדיון באפשרויות לסיום המשפט. הנשיא חותר לגישור במטרה לקדם הסדר טיעון. היום תכנס היועמ\"שית את התובעים לגיבוש העמדה שתוצ…",
+   "title": "האיחוד האירופי מחלק \"מתנות\" לישראל: \"הזדמנות לדף חדש\" | שורת המחוות",
+   "summary": "אחרי ביקור שרת החוץ ובצל חילופי השלטון והחזרת המעצרים המנהליים - האיחוד האירופי מודיע על שורת צעדים לשיקום היחסים. \"הממשלה החדשה מציבה הזדמנות\", הכריזו בבריסל. לפיד יוזמן לישיבת מועצה, הסנקציות על תוכניות כלכליות יוסרו - וייפתחו אפשרויות לשיתופי פעולה במחקרי ע…",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/hj3pseowmg",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/06/26/SyKFp11iEgg/SyKFp11iEgg_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/r11ejjtbqx",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/15/BJ8lX9CgXl/BJ8lX9CgXl_860_0_1986_1118_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -160,11 +160,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "פוליטיקה",
-   "title": "מפגינים חרדים חוסמים את כביש 4 והציתו עץ בגלל מעצר עריק",
-   "summary": "הכביש המרכזי נחסם במפתיע, באמצע הלילה, באזור מחלף גבעת שמואל. המפגינים הציתו עץ ולא אפשרו לנהגים לעבור. שוטרים הוזעקו למקום: \"פועלים להשבת הסדר הציבורי\"",
+   "title": "המחלוקות שנחשפו במאר-א-לאגו - וזו ששווה 3.8 מיליארד דולר בשנה",
+   "summary": "בזמן שהם מנסים לבנות שפה משותפת, פגישתם הראשונה של איזנקוט וטראמפ חשפה גם פערים בין ירושלים לוושינגטון: מהנוכחות בסוריה, דרך היחס לארדואן ועד להפסקת הסיוע הביטחוני ש\"תיצור בעיה קשה\". מנגד, חשף רה\"מ את הקמת הצוות להתמודדות עם איראן - וקיבל מהנשיא גיבוי פומבי לפ…",
    "source": "ynet - חדשות",
-   "link": "https://www.ynet.co.il/news/article/rk1ixfuzql",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/B1ZYHF00ZQx/B1ZYHF00ZQx_2_0_1279_720_0_medium.jpg",
+   "link": "https://www.ynet.co.il/news/article/rkpqca00117e",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/23/rJMjG4JKZXe/rJMjG4JKZXe_124_316_1187_668_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -216,11 +216,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "מומחה הנשק ואיש הפעלולים פיני קלויר נהרג בפיצוץ בסדנה שלו",
-   "summary": "פיני קלויר, מומחה הפירוטכניקה והנשק הוותיק שליווה מאז שנות ה-70 הפקות ענק בישראל ובעולם - בהן \"בופור\", \"לבנון\" ו\"תמונת הניצחון\" - נהרג בפיצוץ בסדנה שלו בכפר מרדכי, שבו נפצע אדם נוסף באורח בינוני. הבמאי אבי נשר ספד לו: \"היה אחד מאנשי הפירוטכניקה הבכירים באירופה…",
+   "title": "\"מקווה שהיא לא כועסת עלינו\": עדנה מזי\"א השאירה מחזה לא גמור. עכשיו הוא עולה לבמה",
+   "summary": "כשמזי\"א הלכה לעולמה אחרי מאבק בסרטן ב-2023, היא הותירה את \"החבורה\", מחזה לא גמור על חברי ילדות וסוד שהדחיקו. בתה אלישבע חיפשה מי שישלים אותו, המחזאית שחר פנקס סירבה תחילה והבמאי נועם שמואל מצא פתרון. בחדר החזרות בהבימה, רגע לפני הבכורה, הם מספרים על האתגר בשימ…",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/s1b11u5lw7l",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/H1l0C40LWXx/H1l0C40LWXx_29_25_663_373_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/ryzb6kowmg",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/17/rk8kk5Mb117e/rk8kk5Mb117e_646_38_1558_877_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -230,11 +230,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "אחרי הכישלון בבחירות: התפקיד החדש של נטע לי שם טוב",
-   "summary": "נטע לי שם טוב מצטרפת לערוץ  I24NEWS ותגיש את התוכנית \"קבינט שישי\" במקום נווה דרומי",
+   "title": "אספקת אוויר / שלמה ארצי",
+   "summary": "ב\"טַּבָּח\" הם מדברים על רוטב, אבל בעצם מדברים על כישלון. מתווכחים על טוסט, אבל בעצם נאבקים על הכרה ואהבה. אבל אמאל'ה, מה זו המנה הזו \"ראביט\"?",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/hjwlptvwxl",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/03/30/rk11Z7PLTkx/rk11Z7PLTkx_0_73_989_557_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/yokra14991109",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/04/10/BJdY1hkNxC/BJdY1hkNxC_0_0_1920_1080_0_medium.jpg",
    "stats": [
     [
      "מקור",
@@ -244,11 +244,11 @@ window.NEWS_DATA = {
   },
   {
    "section": "בידור",
-   "title": "לא רק \"אתה לא תעבור\": עשרת הרגעים הגדולים בטרילוגיית \"שר הטבעות\"",
-   "summary": "גנדלף הכריז You shall not pass מול השד הכי נורא שיש - וקיים את ההבטחה. לגולאס יצא בדילוג לקרב נגד פיל ענק, וגולום סיפק לנו הצצה לראש מיוסר ומטורף: היו המון סצנות מופלאות בסרטי \"שר הטבעות\", אבל עברו בדיוק 25 שנה מאז שהסאגה התחילה - אז חזרנו אליהן. למקרה שמישהו …",
+   "title": "בְּריט מארי היתה כאן - חלק 13",
+   "summary": "בלעדי למנויי ידיעות+: בריט-מארי, הטרחנית המושלמת, עוזבת את בעלה הבוגד ומגלה בעיירה נידחת שמתחת לשכבות הסדר והניקיון שלה מסתתר לב חם שיכול להאיר עולם. רומן קומי מריר ומרגש שמוגש בהמשכים, חלק נוסף מדי יום",
    "source": "ynet - תרבות ובידור",
-   "link": "https://www.ynet.co.il/entertainment/article/sjayvfbbql",
-   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/21/H1DT5DIZXg/H1DT5DIZXg_0_0_850_479_0_medium.jpg",
+   "link": "https://www.ynet.co.il/entertainment/article/vp2lz7ukp",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/BJedyf1ve7e/BJedyf1ve7e_0_0_1919_1080_0_medium.jpg",
    "stats": [
     [
      "מקור",
